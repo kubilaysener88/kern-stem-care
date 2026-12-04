@@ -98,6 +98,8 @@ const ROUTES = [
   '/es/blog/celulas-madre-rodilla-precio',
   '/en/blog/how-are-stem-cells-injected-aftercare',
   '/es/blog/como-se-aplican-las-celulas-madre',
+  '/en/blog/mesenchymal-stem-cells',
+  '/es/blog/celulas-madre-mesenquimales',
   // Partner and team detail pages. These were never covered: the partner pages
   // are photo galleries and credential badges, which is exactly where contrast
   // and alt-text problems hide, and Y&H Clinic went public with six photos.
