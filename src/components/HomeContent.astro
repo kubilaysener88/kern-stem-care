@@ -45,7 +45,7 @@ const estimateHref = lang === 'es' ? '/es/cotizacion' : '/en/estimate';
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="hero-flags">🇲🇽 <span>{c.hero.flagsPre}</span> · <span>{c.hero.flagsMid}</span> 🌎 🇺🇸 🇨🇦</span>
+      <span class="hero-flags hero-intro">🇲🇽 {c.hero.flagsPre} · {c.hero.flagsMid} <span class="nowrap">🌎 🇺🇸 🇨🇦</span></span>
       <h1>{c.hero.h1}</h1>
       {c.hero.tagline && <p class="hero-tagline">{c.hero.tagline}</p>}
       {c.hero.p && <p>{c.hero.p}</p>}
@@ -388,7 +388,7 @@ const estimateHref = lang === 'es' ? '/es/cotizacion' : '/en/estimate';
           </div>
           <div class="field"><label><span>{c.contact.form.labelMessage}</span><textarea name="message" rows="4"></textarea></label></div>
           <button class="btn btn-primary" style="width:100%">{c.contact.form.submit}</button>
-          <p style="font-size:.74rem;color:var(--muted);margin:12px 0 0">{c.contact.form.fineprint}</p>
+          <p style="font-size:.78rem;color:var(--muted);margin:12px 0 0">{c.contact.form.fineprint}</p>
         </form>
       </div>
     </div>
@@ -488,6 +488,17 @@ const estimateHref = lang === 'es' ? '/es/cotizacion' : '/en/estimate';
     font-weight: 600;
     margin-bottom: 22px;
   }
+  /* The intro line is one sentence, not a row of chips: as a flex row each text
+     run became its own column, so on a phone it broke into two narrow stacks with
+     the flags stranded at the side. Let it wrap like text, flags kept together. */
+  .hero-intro {
+    display: inline-block;
+    line-height: 1.5;
+    border-radius: 22px;
+  }
+  .hero-intro .nowrap {
+    white-space: nowrap;
+  }
   .hero-cta {
     display: flex;
     gap: 14px;
@@ -521,7 +532,8 @@ const estimateHref = lang === 'es' ? '/es/cotizacion' : '/en/estimate';
     margin-top: 6px;
   }
   .hero-card .tiny {
-    font-size: 0.72rem;
+    /* 0.78rem: anything under 12px is hard to read on a phone. */
+    font-size: 0.78rem;
     color: var(--muted);
     margin: 10px 0 0;
   }

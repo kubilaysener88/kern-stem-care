@@ -729,7 +729,7 @@ const en: HomeContent = {
     info: [
       { icon: '📞', title: 'Call / WhatsApp', value: '+52 998 767 8979' },
       { icon: '✉️', title: 'Email', value: 'kernstemcare@gmail.com' },
-      { icon: '📍', title: 'Agency Office', value: 'Retorno Viento, SM 4, Núm. 10, Benito Juárez, Cancún, Q.R., México' },
+      { icon: '📍', title: 'Agency Office', value: 'Retorno Viento 15, SM 4, Benito Juárez, Cancún, Q.R., México' },
       { icon: '🕐', title: 'Patient Line Hours', value: 'Mon–Sat, 9am–6pm CST' },
     ],
     form: {
@@ -1206,7 +1206,7 @@ const es: HomeContent = {
     info: [
       { icon: '📞', title: 'Llamada / WhatsApp', value: '+52 998 767 8979' },
       { icon: '✉️', title: 'Correo', value: 'kernstemcare@gmail.com' },
-      { icon: '📍', title: 'Oficina de la Agencia', value: 'Retorno Viento, SM 4, Núm. 10, Benito Juárez, Cancún, Q.R., México' },
+      { icon: '📍', title: 'Oficina de la Agencia', value: 'Retorno Viento 15, SM 4, Benito Juárez, Cancún, Q.R., México' },
       { icon: '🕐', title: 'Horario', value: 'Lun–Sáb, 9am–6pm CST' },
     ],
     form: {

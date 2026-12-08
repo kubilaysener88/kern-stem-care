@@ -40,13 +40,20 @@ const t =
     color: #fff;
     font-weight: 700;
     white-space: nowrap;
+    /* Padding grows the tap target to 24px+ without changing how it looks. */
+    display: inline-block;
+    padding: 4px 6px;
   }
   .announce a:hover {
     text-decoration: underline;
   }
   @media (max-width: 560px) {
     .announce .wrap {
-      font-size: 0.74rem;
+      /* 0.8rem (12.8px): 0.74rem rendered at 11.8px, too small to read on a phone. */
+      font-size: 0.8rem;
+      gap: 2px 16px;
+      padding-top: 6px;
+      padding-bottom: 6px;
     }
   }
 </style>

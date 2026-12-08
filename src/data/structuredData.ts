@@ -87,7 +87,7 @@ export function organizationNode(site: string, lang: Lang) {
     priceRange: '$850 - $7500',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Retorno Viento, SM 4, Núm. 10',
+      streetAddress: 'Retorno Viento 15, SM 4',
       addressLocality: 'Cancún',
       addressRegion: 'Quintana Roo',
       postalCode: '77500',

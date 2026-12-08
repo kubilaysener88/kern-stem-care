@@ -217,10 +217,10 @@ npm run test:a11y # axe-core WCAG 2.1 AA scan of every route, desktop + mobile (
   its menu entry appear on their own once `HAS_TESTIMONIALS` is true.
 - Fill in the patient coordinator profile and the second partner lab. The three
   real partners (Timeless Beauty, Y&H Clinic, NAO Biotechnology) are done.
-- **Confirm form submissions actually reach someone.** Forms are wired to
-  **Netlify Forms** (`data-netlify`, names: `contact`, `lead`, `newsletter`;
-  shared AJAX handler in `FormHandler.astro`). Email notifications have to be
-  switched on in the Netlify UI (Forms → Settings → email/Slack/webhook), and as
-  of 2026-09-27 nobody has confirmed they are — if not, a patient's quote
-  request goes nowhere. To use a different backend, point `FormHandler.astro`'s
+- Form submissions reach the owner — confirmed by the client on 2026-12-04, after
+  a real test on 2026-10-22 arrived by email. Forms are wired to **Netlify Forms**
+  (`data-netlify`, names: `contact`, `lead`, `newsletter`; shared AJAX handler in
+  `FormHandler.astro`); quotes also go to a Google Sheet through the Make.com
+  scenario "Integration Webhooks". If notifications ever stop, check Netlify →
+  Forms → Settings first. To use a different backend, point `FormHandler.astro`'s
   `fetch` at it.

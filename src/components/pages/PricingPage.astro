@@ -48,7 +48,7 @@ const faqSchema = {
     <div class="wrap">
       <h2>{p.tableTitle}</h2>
       <div class="table-wrap">
-        <table>
+        <table class="price-table">
           <thead>
             <tr><th>{p.tableHead.item}</th><th>{p.tableHead.price}</th></tr>
           </thead>
@@ -187,6 +187,12 @@ const faqSchema = {
   td.price {
     font-weight: 700;
     color: var(--navy);
+  }
+  /* A fixed layout splits columns 50/50, but most prices are six characters
+     ("$2,300"): on a phone half the screen sat empty while the description was
+     squeezed into one-word lines. The longest price still wraps fine at 30%. */
+  .price-table th:last-child {
+    width: 30%;
   }
   .item {
     display: block;

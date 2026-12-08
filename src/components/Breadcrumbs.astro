@@ -64,8 +64,10 @@ const jsonld = {
     flex-wrap: wrap;
     align-items: center;
     gap: 2px 0;
-    padding-top: 10px;
-    padding-bottom: 10px;
+    /* 6px here + 4px on each link keeps the bar the same height while making
+       every crumb a 24px+ touch target. */
+    padding-top: 6px;
+    padding-bottom: 6px;
   }
   .breadcrumbs li {
     display: inline-flex;
@@ -73,6 +75,8 @@ const jsonld = {
   }
   .breadcrumbs a {
     color: var(--muted);
+    display: inline-block;
+    padding: 4px 0;
   }
   .breadcrumbs a:hover {
     color: var(--blue);

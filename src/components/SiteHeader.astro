@@ -1,6 +1,6 @@
 ---
 import type { Lang } from '../i18n/ui';
-import { getNav, getConsultLabel, getTagline } from '../i18n/nav';
+import { getNav, getConsultLabel } from '../i18n/nav';
 import { getRouteFromUrl, withSlash } from '../i18n/utils';
 import { ANALYTICS_EVENTS } from '../config/analytics';
 
@@ -16,7 +16,6 @@ const { lang, altLangPath } = Astro.props;
 
 const nav = getNav(lang);
 const consult = getConsultLabel(lang);
-const tagline = getTagline(lang);
 
 const current = Astro.url.pathname.replace(/\/+$/, '') || `/${lang}`;
 const route = getRouteFromUrl(Astro.url);
@@ -36,7 +35,6 @@ const calendarSvg = `<svg viewBox="0 0 24 24" width="17" height="17" fill="none"
       <img class="mark" src="/assets/logo/kern-icon-color.png" alt="" width="40" height="40" />
       <span class="brand-text">
         <span class="brand-name">Kern Stem Care</span>
-        <span class="brand-tag">{tagline}</span>
       </span>
     </a>
 
@@ -148,14 +146,6 @@ const calendarSvg = `<svg viewBox="0 0 24 24" width="17" height="17" fill="none"
     color: var(--navy);
     font-size: 1.12rem;
     letter-spacing: -0.01em;
-  }
-  .brand-tag {
-    font-size: 0.6rem;
-    font-weight: 600;
-    letter-spacing: 0.16em;
-    color: var(--teal-text);
-    text-transform: uppercase;
-    margin-top: 2px;
   }
 
   /* Primary nav */
@@ -273,7 +263,8 @@ const calendarSvg = `<svg viewBox="0 0 24 24" width="17" height="17" fill="none"
     font-weight: 700;
   }
   .lang a {
-    padding: 5px 11px;
+    /* 8px vertical padding keeps each language a 24px+ touch target (WCAG 2.5.8). */
+    padding: 8px 12px;
     border-radius: 50px;
     color: var(--muted);
     line-height: 1;
@@ -366,15 +357,13 @@ const calendarSvg = `<svg viewBox="0 0 24 24" width="17" height="17" fill="none"
     transform: rotate(-45deg);
   }
 
-  /* Tagline only shows on wide screens where there's room next to the full nav. */
-  @media (max-width: 1400px) {
-    .brand-tag {
-      display: none;
-    }
-  }
 
-  /* Mobile / compact nav (raised so the longer Spanish nav never overflows). */
-  @media (max-width: 1240px) {
+  /* Compact nav. The full Spanish menu needs ~1,365px next to the logo and the
+     actions, and the header container caps at 1,380px, so below 1,400px the menu
+     must collapse. At 1,240px (the old breakpoint) it ran past the screen edge
+     on every 1,280–1,366px laptop and cut off the "Agendar Consulta" button.
+     The tagline under the logo was removed for the same reason: it never fit. */
+  @media (max-width: 1399px) {
     .primary {
       position: fixed;
       inset: 76px 0 auto 0;
@@ -428,6 +417,12 @@ const calendarSvg = `<svg viewBox="0 0 24 24" width="17" height="17" fill="none"
     .hamburger {
       display: block;
     }
+  }
+
+  /* Phones: no room for the booking button beside the logo, so it moves into
+     the menu panel. Tablets and laptops keep it in the header: it used to
+     vanish there as soon as the hamburger appeared. */
+  @media (max-width: 767px) {
     .actions .cta {
       display: none;
     }
@@ -436,6 +431,33 @@ const calendarSvg = `<svg viewBox="0 0 24 24" width="17" height="17" fill="none"
       margin-top: 10px;
       padding-top: 16px;
       border-top: 1px solid var(--line);
+    }
+  }
+
+  /* Small phones (360px): the 24px EN/ES targets left the menu button 4px past
+     the edge, so tighten the gaps and the language padding. */
+  @media (max-width: 374px) {
+    .bar {
+      gap: 10px;
+    }
+    .actions {
+      gap: 6px;
+    }
+    .lang a {
+      padding: 8px 9px;
+    }
+  }
+
+  /* Narrowest phones (320px): on one line, the name, EN/ES and the menu button
+     ran 40px past the screen edge, pushing the menu button out of reach. Let
+     the name wrap onto two lines as well. */
+  @media (max-width: 359px) {
+    .brand {
+      gap: 8px;
+    }
+    .brand-name {
+      font-size: 1rem;
+      max-width: 5.5em;
     }
   }
 </style>

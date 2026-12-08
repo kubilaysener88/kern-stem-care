@@ -692,7 +692,10 @@ p {
   padding: 12px 14px;
   border: 1px solid var(--line);
   border-radius: 9px;
-  font-size: 0.94rem;
+  /* 16px, not less: iOS Safari zooms the page into any focused field whose
+     text is under 16px, and the patient then has to pinch back out of every
+     field of the quote form. */
+  font-size: 1rem;
   font-family: inherit;
 }
 /* Phone field: country dial code ("lada") select + number input side by side. */
