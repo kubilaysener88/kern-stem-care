@@ -1,11 +1,11 @@
 ---
 title: 'Freeze-dried placenta therapy: what it is, what the research says, and what it costs'
-metaTitle: 'Freeze-dried placenta: what it is and costs'
+metaTitle: 'Freeze-Dried Placenta: Uses and Cost'
 description: 'What freeze-dried placenta therapy is, what the published research actually covers, what it costs in Cancún, and who explores it.'
 lang: 'en'
 translationKey: 'freeze-dried-placenta-therapy'
 pubDate: 2026-09-21
-updatedDate: 2026-10-21
+updatedDate: 2026-12-09
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -15,7 +15,7 @@ draft: false
 
 ## Short answer
 
-**[Freeze-dried placenta therapy](/en/services/placenta/)** is a lyophilized (freeze-dried) placental-tissue preparation, given as subdermal injections in the lower abdomen rather than intravenously. It's the least established of the four: the published evidence is thinner than for stem cells or exosomes, and comes mostly from small trials of placental extract for menopausal symptoms — most of them with an **oral**, pig-derived supplement, and a few with an **injected human** extract, usually given several times a week. None of that transfers automatically to the product and schedule applied here. It costs **$880 USD** per application and is not approved for any specific condition.
+**[Freeze-dried placenta therapy](/en/services/placenta/)** is a lyophilized (freeze-dried) placental-tissue preparation, given as subdermal injections in the lower abdomen rather than intravenously. **What is it used for?** It is explored as support for overall wellness — energy, metabolism and hormonal balance — and those are areas of exploration, not established indications. It's the least established of the four: the published evidence is thinner than for stem cells or exosomes, and comes mostly from small trials of placental extract for menopausal symptoms — most of them with an **oral**, pig-derived supplement, and a few with an **injected human** extract, usually given several times a week. None of that transfers automatically to the product and schedule applied here. It costs **$880 USD** per application and is not approved for any specific condition.
 
 ## What freeze-dried placenta actually is
 

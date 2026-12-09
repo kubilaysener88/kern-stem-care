@@ -5,7 +5,7 @@ description: 'Un viaje de medicina regenerativa a Cancún paso a paso: la evalua
 lang: 'es'
 translationKey: 'medical-travel-cancun'
 pubDate: 2026-06-24
-updatedDate: 2026-09-05
+updatedDate: 2026-12-09
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -20,8 +20,12 @@ draft: false
    WhatsApp o en una llamada — y un coordinador bilingüe te responde en menos de 24 horas, de
    lunes a sábado. Canalizamos tu caso al médico aliado más adecuado, que lo revisa y te
    explica qué es realista para tu situación.
-2. **Cotización detallada por escrito.** Ves exactamente qué incluye y a quién le pagas.
-3. **Planear el viaje.** Coordinamos orientación de vuelos, hospedaje y fechas de citas.
+2. **Cotización detallada por escrito.** Ves exactamente qué incluye y a quién le pagas. Tiene
+   vigencia de 30 días, y se paga completa antes de las 4 pm del día anterior a tu aplicación —
+   es el corte para hacerle el pedido al laboratorio.
+3. **Planear el viaje.** Fijamos las fechas de tus citas y te asesoramos con los vuelos; si lo
+   prefieres, te los reservamos, y el costo del boleto es tuyo. El hotel lo eliges tú — lo
+   reservas por tu cuenta o nos pides una opción de confianza cerca de la clínica.
 
 Para el recorrido completo paso a paso, visita nuestra página de
 **[Pacientes Internacionales](/es/process/)**.
@@ -48,8 +52,10 @@ Para el recorrido completo paso a paso, visita nuestra página de
 
 ## Después de regresar a casa
 
-Te ayudamos con las instrucciones de alta y seguimos en contacto para el seguimiento.
-Recuerda que los resultados varían de persona a persona y no se garantiza ningún resultado.
+Sales con las indicaciones de cuidado del médico tratante, y tu coordinador sigue disponible
+para dudas cuando ya estás en casa. El seguimiento médico allá no forma parte de la cotización,
+y cualquier aplicación adicional que un médico recomiende se cotiza aparte. Recuerda que los resultados varían de persona a persona y no se garantiza ningún
+resultado.
 
 ## Qué llevar
 
@@ -78,9 +84,9 @@ hotel hace todo más llevadero.
 ### ¿Es seguro Cancún para el turismo médico?
 Cancún es el principal destino turístico internacional de México, con vuelos directos de dos a
 cuatro horas desde la mayoría de las ciudades grandes de EE.UU. y Canadá — una ciudad construida
-alrededor del visitante internacional, con la infraestructura que eso implica. Tu coordinador
-gestiona el hospedaje cerca de la clínica y permanece disponible durante toda tu estancia, así
-que no andas resolviendo una ciudad desconocida por tu cuenta.
+alrededor del visitante internacional, con la infraestructura que eso implica. Si lo quieres, tu
+coordinador te sugiere un hotel de confianza cerca de la clínica, y permanece disponible durante
+toda tu estancia, así que no andas resolviendo una ciudad desconocida por tu cuenta.
 
 ## Para saber más
 
@@ -88,6 +94,7 @@ que no andas resolviendo una ciudad desconocida por tu cuenta.
 
 ## Cómo ayuda Kern Stem Care
 
-Un coordinador bilingüe se encarga de la verificación, el viaje, el hospedaje y las citas
-desde tu primera llamada hasta el seguimiento — para que te concentres en tu salud.
+Un coordinador bilingüe se encarga de la verificación y las citas, y de la parte del viaje que
+quieras dejarnos, desde tu primer mensaje hasta tu vuelo de regreso — para que te concentres en
+tu salud.
 Solicita una evaluación gratuita para comenzar.

@@ -5,6 +5,7 @@ description: 'What the real risks and side effects of stem cell therapy are, why
 lang: 'en'
 translationKey: 'stem-cell-therapy-safety'
 pubDate: 2026-09-03
+updatedDate: 2026-12-09
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -14,7 +15,9 @@ draft: false
 
 ## Short answer
 
-Yes — when it's performed by a licensed physician, using properly sourced cells, in an accredited lab. Most of the real danger doesn't come from the therapy itself; it comes from unlicensed clinics cutting corners on sourcing, sterility, or oversight. Knowing the difference is the single best thing you can do to protect yourself.
+It carries real risks, most of them mild — and how safe it is for you depends heavily on who prepares and applies the cells. The common side effects are pain, swelling or bruising where the injection went in, sometimes with a day or two of tiredness or low fever; they usually pass within a week. The serious ones — infection, an immune reaction, or tissue growing where it should not — are uncommon, and the most serious complications on record have mostly been traced to clinics with weak oversight of how cells were sourced, tested and kept sterile. No provider can make it risk-free. A licensed physician, a licensed laboratory and a certificate for the cell batch make the serious risks much less likely.
+
+Weighing a clinic in Mexico specifically? [Is stem cell therapy in Mexico safe?](/en/blog/is-stem-cell-therapy-in-mexico-safe/) covers what COFEPRIS checks and the documented cases.
 
 ## What "stem cell therapy" actually means here
 
@@ -35,7 +38,7 @@ None of these risks disappear entirely with a good provider — but they become 
 
 ## Why some clinics are riskier than others
 
-Regulators and patient-safety organizations have repeatedly flagged "stem cell tourism" — patients traveling for treatment at clinics with weak oversight — as the common thread behind the most serious complications. The therapy itself isn't inherently the danger; **who's providing it, and how,** is.
+Regulators and patient-safety organizations have repeatedly flagged "stem cell tourism" — patients traveling for treatment at clinics with weak oversight — as the common thread behind the most serious complications. That does not make the therapy itself risk-free — the risks above apply anywhere — but it is why **who provides it, and how,** matters more than any brochure.
 
 ## How to tell a legitimate clinic from a risky one
 
@@ -64,8 +67,9 @@ before asking you to trust anyone:
   for viability and cell identity, karyotype analysis for genetic stability, and
   oncogene-expression screening. Each one ships with its own signed Certificate of Quality.
 - **The physicians.** Every treating physician in the network is named with their *cédula
-  profesional* — Dr. Luigi Palermo (7606055) and Dr. Fernando José Núñez Prouxl (10566813) —
-  so you can look them up on the government registry without asking us.
+  profesional* — Dra. Beleguí Sánchez Guzmán (11082915), who treats the patients we coordinate
+  in Cancún, and Dr. Luigi Palermo (7606055) and Dr. Fernando José Núñez Prouxl (10566813) in
+  Playa del Carmen — so you can look them up on the government registry without asking us.
 - **The evaluation.** It happens with the treating physician, on a video consultation, before
   you pay and before you book a flight. That is the step where a physician catches the cases a
   therapy is wrong for — and if the answer is no, it has cost you nothing.

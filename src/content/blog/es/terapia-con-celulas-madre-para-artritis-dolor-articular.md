@@ -5,6 +5,7 @@ description: 'Qué muestra realmente la investigación sobre células madre mese
 lang: 'es'
 translationKey: 'stem-cell-therapy-arthritis-joint-pain'
 pubDate: 2026-09-07
+updatedDate: 2026-12-09
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -40,7 +41,19 @@ determina un médico certificado.
   sitio de inyección (consulta nuestra guía sobre [por qué el dolor puede empeorar antes de mejorar](/es/blog/es-normal-que-duela-mas-antes-de-mejorar/)).
   Las revisiones señalan de forma consistente que aún se necesitan más datos de largo plazo de ensayos grandes.
 
-<!-- PENDIENTE: Agrega aquí matices específicos de la condición que tus médicos aliados quieran incluir — p. ej. qué grados de osteoartritis responden mejor, cuándo la terapia con MSC no es adecuada. -->
+## Articulación por articulación
+
+Lo que muestra la investigación — y quién suele ser candidato — cambia según la articulación. Lo explicamos
+por separado:
+
+- **Rodilla:** [¿las células madre regeneran el cartílago de la rodilla?](/es/blog/celulas-madre-regenerar-cartilago-rodilla/)
+  y [cuánto cuestan las células madre en la rodilla](/es/blog/celulas-madre-rodilla-precio/)
+- **Cadera:** [células madre para la cadera](/es/blog/celulas-madre-para-la-cadera/)
+- **Hombro:** [células madre para el hombro y el manguito rotador](/es/blog/celulas-madre-para-hombro-manguito-rotador/)
+- **Columna:** [células madre para hernia de disco y columna](/es/blog/celulas-madre-para-hernia-de-disco-y-columna/)
+
+En lo que coordinamos en Cancún, una articulación cuesta **$2,300 USD**, con 56 millones de células madre, y
+dos articulaciones **$4,250 USD**. La lista completa está en la [página de precios](/es/precios/).
 
 ## ¿Es adecuada para tu caso?
 

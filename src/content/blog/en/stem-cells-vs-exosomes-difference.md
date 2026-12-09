@@ -1,10 +1,11 @@
 ---
-title: 'Stem cells vs. exosomes: what is the difference?'
-metaTitle: 'Stem Cells vs Exosomes: The Difference'
-description: 'A plain-language comparison of stem cells and exosomes: what each one is, how each is studied, and how patients decide between them with a physician.'
+title: 'Stem cells vs. exosomes: what is the difference, and what does each cost?'
+metaTitle: 'Stem Cells vs. Exosomes: Difference and Cost'
+description: 'Stem cells are living cells; exosomes are the signals they release, with no cells inside. How each is dosed, and what each costs in Cancún: from $970 USD.'
 lang: 'en'
 translationKey: 'stem-cells-vs-exosomes'
 pubDate: 2026-06-18
+updatedDate: 2026-12-09
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -12,69 +13,87 @@ tags: ['stem cells', 'exosomes', 'education']
 draft: false
 ---
 
+## Short answer
 
-## The simple version
+**[Stem cells](/en/services/stem-cells/)** are living cells; **[exosomes](/en/services/exosomes/)** are
+microscopic vesicles that cells release to communicate, with no cell inside. One is the cell; the other is the
+message the cell sends. That is why they are dosed differently — stem cells by the number of cells, exosomes
+by the number of particles — and why they cost differently: for what we coordinate in Cancún, one joint with
+stem cells costs **$2,300 USD** and exosomes start at **$970 USD**. Which one suits you, if either does, is
+decided by the treating physician at your evaluation, not by the price.
 
-**[Stem cells](/en/services/stem-cells/)** are living cells studied for their role in tissue repair and regeneration.
-**[Exosomes](/en/services/exosomes/)** are tiny vesicles *released by* cells that are studied for their role in
-cell-to-cell signaling. One is a cell; the other is a messenger the cell sends.
-<!-- PENDIENTE: Refine these definitions with your clinical reviewer. -->
+## The difference, point by point
 
-## How they're studied
-
-| | Stem cells | Exosomes |
+| | Stem cells (mesenchymal) | Exosomes |
 | --- | --- | --- |
-| What it is | A living cell | A cell-released vesicle |
-| Studied for | Repair & regeneration | Signaling & communication |
-| Research history | Decades of published research | A newer, fast-growing field |
-| Typical delivery | Clinic-specific | Clinic-specific |
+| What it is | A living cell | A vesicle the cell releases, with no living cells |
+| How it is dosed | By cell count: 56 million per joint, or 2 million per kilogram of body weight by IV | By particle count: 5 billion, 15 billion ultrapurified or 20 billion |
+| Price for what we coordinate | $2,300 one joint · $4,250 two · $2,300 – $7,500 by IV, scaled to body weight | $970 · $2,490 · $2,630 |
+| Research | Decades of published studies | A newer field, with less evidence |
+| Approval | Investigational for joints, wellness and skin | Investigational; not approved to treat specific diseases |
 
-<!-- PENDIENTE: Replace the table contents with details your partner clinics confirm. -->
+Prices are in U.S. dollars. The full list, and what each figure includes, is on the
+**[prices page](/en/pricing/)**.
 
-Not sure which applies to your case? [Request a free evaluation →](/en/estimate/)
+## What each one is
 
-## Which one might be right for you?
+**Mesenchymal stem cells** are the ones used in joint, orthopedic and wellness applications. They are studied
+mainly for their ability to modulate inflammation and support tissue repair, rather than for turning into new
+tissue — the detail is in [what mesenchymal stem cells are](/en/blog/mesenchymal-stem-cells/). They are
+injected into the joint or given by IV; how the two routes differ is in
+[stem cell IV vs. joint injection](/en/blog/stem-cell-iv-vs-joint-injection/).
 
-Neither therapy is a better choice across the board — it depends on your condition and what a
-licensed physician sees during your evaluation. As a general pattern in our network:
+**Exosomes** are tied to how those same cells work: one of the most studied hypotheses is that much of the
+effect of stem cells happens through the signals they release. An exosome preparation delivers those signals
+without the cells — which is why it is sometimes described as "the signal without the cell that produced it".
+[Learn how it works →](/en/services/exosomes/)
 
-- **Stem cell therapy** is more often considered for joint and orthopedic concerns, sports-injury
-  recovery, and general vitality — it's the most extensively studied of the cellular therapies we
-  coordinate. [See how stem cell therapy works →](/en/services/stem-cells/)
-- **Exosome therapy** is more often considered for skin quality, recovery support alongside other
-  therapies, and immune wellness — a newer, cell-free approach with a smaller but growing body of
-  research. [See how exosome therapy works →](/en/services/exosomes/)
+## Which might be right for you?
 
-Some protocols combine both. Your physician confirms what's appropriate for you during your
-evaluation — it isn't a menu you pick from on your own.
+Neither is better in every case. As a general pattern in our network:
+
+- **Stem cells** are considered more often for joint and orthopedic complaints, sports-injury recovery and
+  overall wellness — they are the most studied of the cellular therapies we coordinate.
+- **Exosomes** are considered more often for skin quality and as support alongside other therapies — a newer,
+  cell-free approach with smaller but growing evidence.
+
+Some protocols combine the two. The treating physician confirms what is appropriate for you in the Zoom
+evaluation, before you travel — it is not a menu you pick from on your own, and if you are not a candidate
+for either, you have spent nothing.
+
+Not sure which applies to you? [Request a free evaluation →](/en/estimate/)
 
 ## "Investigational" applies to both
 
-Many of these therapies are **not approved by the U.S. FDA or Health Canada** for specific
-diseases and are considered investigational. Outcomes vary and no result is guaranteed.
+For joints, skin and wellness, neither stem cells nor exosomes are approved by the U.S. FDA or Health Canada;
+both are considered investigational. The FDA has approved blood stem cell products and, since 2024, one
+mesenchymal product for a complication of bone marrow transplants — we explain it in
+[why stem cell therapy isn't FDA-approved](/en/blog/why-isnt-stem-cell-therapy-fda-approved/). Outcomes vary
+and no result is guaranteed.
 
 ## Common questions
 
 ### Which is better, stem cells or exosomes?
-There's no universal winner. Stem cells have the longer research history; exosomes are newer and
-cell-free. Which fits your case depends on your condition and your physician's assessment.
+There is no universal answer. Stem cells have a longer research history; exosomes are newer and cell-free.
+What suits you depends on your condition and on the treating physician's evaluation.
+
+### Why are they priced differently?
+Because they are different products measured in different units: stem cells by the number of living cells,
+exosomes by the number of particles. That is also why the 15 billion preparation costs almost as much as the
+20 billion one: ultrapurification is an extra processing step, not a larger quantity.
 
 ### Can stem cells and exosomes be combined?
-Some protocols use both together. Whether that applies to you is a clinical decision your
-treating physician makes during your evaluation.
+Some protocols use both together. Whether that applies to you is a clinical decision the treating physician
+makes during your evaluation.
 
-### Are stem cells or exosomes FDA-approved?
-Neither is approved by the FDA or Health Canada for specific diseases. Both remain
-investigational, and no outcome is guaranteed by us or any provider.
+### Are they FDA-approved?
+For joints, skin or wellness, no: neither the FDA nor Health Canada has approved them for those uses, and they
+are considered investigational. The FDA's stem cell approvals are for blood diseases and for one complication
+of bone marrow transplants.
 
 ### Which has more research behind it?
-Stem cells: decades of published research. Exosomes: a newer field with evidence still
-developing. Neither is more or less "real" — they're simply at different stages of study.
-
-## How patients usually decide
-
-The right choice depends on your condition, your physician's assessment, and the protocol a
-licensed clinic offers — not on which sounds newer. <!-- PENDIENTE: Explain how your coordinators frame the conversation. -->
+Stem cells: decades of published research. Exosomes: a newer field with developing evidence. They are at
+different stages of study.
 
 ## Further reading
 
@@ -82,5 +101,6 @@ licensed clinic offers — not on which sounds newer. <!-- PENDIENTE: Explain ho
 
 ## How Kern Stem Care helps
 
-We explain the options in plain language and connect you with licensed physicians who can
-assess your specific case. Request a free evaluation to talk it through.
+We explain the options in plain language, connect you with the treating physician at a government-licensed
+(COFEPRIS) clinic, who reviews your case by video consultation before you travel, and give you the written
+quote before you commit to anything. [Get your free evaluation →](/en/estimate/)

@@ -5,6 +5,7 @@ description: 'Qué es la terapia con exosomas para la piel, qué dice la investi
 lang: 'es'
 translationKey: 'exosome-therapy-skin'
 pubDate: 2026-09-15
+updatedDate: 2026-12-09
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -35,7 +36,6 @@ aprobada por la FDA para ninguna condición específica y los resultados varían
   estandarizados más grandes y con seguimiento más largo para confirmar el tamaño del efecto y la duración de
   los resultados.
 
-<!-- PENDIENTE: Agrega aquí detalles específicos del protocolo que tus clínicas aliadas quieran incluir — p. ej. método de aplicación típico, número de sesiones. -->
 
 ## Qué afecta el costo
 
@@ -43,7 +43,8 @@ El precio de la terapia con exosomas depende de factores similares a otros trata
 consulta el desglose completo en [cuánto cuesta un tratamiento de células madre en México](/es/blog/cuanto-cuesta-la-terapia-con-celulas-madre-en-mexico/).
 Para protocolos específicos de piel, las variables principales son:
 
-- El producto de exosomas y la dosis utilizada
+- El conteo de partículas: en lo que coordinamos, **$970 USD** por 5 mil millones, **$2,490 USD** por 15 mil millones
+  ultrapurificados y **$2,630 USD** por 20 mil millones
 - Si se combina con microneedling u otro método de aplicación
 - Número de sesiones recomendadas para tu caso
 - El viaje — los vuelos, tu hotel y los traslados del aeropuerto quedan fuera de la cifra del tratamiento; nuestra coordinación ya va incluida

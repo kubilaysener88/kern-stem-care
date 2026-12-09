@@ -5,6 +5,7 @@ description: 'What exosome therapy for skin is, what the research says about fin
 lang: 'en'
 translationKey: 'exosome-therapy-skin'
 pubDate: 2026-09-15
+updatedDate: 2026-12-09
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -32,7 +33,6 @@ hydration. It is not FDA-approved for any specific condition and results vary.
   (exosome source, concentration, delivery method), and larger standardized trials with longer follow-up are
   still needed to confirm effect sizes and durability of results.
 
-<!-- PENDIENTE: Add any protocol-specific detail your partner clinics want included — e.g. typical delivery method, number of sessions. -->
 
 ## What affects the cost
 
@@ -40,7 +40,8 @@ Exosome therapy pricing depends on factors similar to other regenerative treatme
 in [how much stem cell and regenerative therapy costs in Mexico](/en/blog/how-much-does-stem-cell-therapy-cost-in-mexico/).
 For skin-specific protocols, the main variables are:
 
-- The exosome product and dose used
+- The particle count: for what we coordinate, **$970 USD** for 5 billion, **$2,490 USD** for 15 billion
+  ultrapurified, and **$2,630 USD** for 20 billion
 - Whether it's combined with microneedling or another delivery method
 - Number of sessions recommended for your case
 - Travel — flights, your hotel and airport transfers sit outside the treatment figure; our coordination is already inside it

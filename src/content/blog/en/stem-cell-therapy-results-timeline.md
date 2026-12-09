@@ -1,10 +1,11 @@
 ---
 title: 'How Long Does It Take to See Results From Stem Cell Therapy?'
-metaTitle: 'How Long Until Stem Cell Therapy Works?'
+metaTitle: 'How Long Does It Take for Stem Cells to Work?'
 description: 'What patients actually report about their recovery timeline after stem cell therapy, why results vary so much, and what realistically influences your odds.'
 lang: 'en'
 translationKey: 'stem-cell-therapy-results-timeline'
 pubDate: 2026-09-03
+updatedDate: 2026-12-09
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -14,7 +15,7 @@ draft: false
 
 ## Short answer
 
-There's no single timeline, and no legitimate provider can promise you one. Patient accounts vary widely — some people notice changes within the first few weeks, many report the most noticeable improvement between three and six months, and some don't notice a meaningful difference at all. Individual results vary, and your physician's evaluation — not a generic timeline — is what should shape your expectations.
+There's no single timeline, and no legitimate provider can promise you one. Patient accounts vary widely — some people notice changes within the first few weeks, many report the most noticeable improvement between three and six months, and some don't notice a meaningful difference at all. Individual results vary, and your physician's evaluation — not a generic timeline — is what should shape your expectations. How long the effects last once they appear is a separate question: we answer it in [how long does stem cell therapy last?](/en/blog/how-long-does-stem-cell-therapy-last/)
 
 ## Why the range is so wide
 

@@ -5,6 +5,7 @@ description: 'What the research actually shows about mesenchymal stem cell thera
 lang: 'en'
 translationKey: 'stem-cell-therapy-arthritis-joint-pain'
 pubDate: 2026-09-07
+updatedDate: 2026-12-09
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -39,7 +40,19 @@ It is not a guaranteed cure, and it is not right for every case — a licensed p
   injection site (see our guide on [why pain can flare before it improves](/en/blog/pain-worse-before-better-stem-cell-therapy/)).
   Reviewers consistently note that long-term data from larger trials is still needed.
 
-<!-- PENDIENTE: Add any condition-specific nuance your partner physicians want included — e.g. which grades of osteoarthritis respond best, when MSC therapy is not appropriate. -->
+## Joint by joint
+
+What the research shows — and who tends to be a candidate — changes from joint to joint. We cover each one
+separately:
+
+- **Knee:** [can stem cells repair knee cartilage?](/en/blog/can-stem-cells-repair-knee-cartilage/)
+  and [what stem cell therapy for the knees costs](/en/blog/stem-cell-therapy-for-knees-cost/)
+- **Hip:** [stem cell therapy for the hip](/en/blog/stem-cell-therapy-for-hip/)
+- **Shoulder:** [stem cell therapy for the shoulder and rotator cuff](/en/blog/stem-cell-therapy-for-shoulder-rotator-cuff/)
+- **Spine:** [stem cells for back pain and herniated discs](/en/blog/stem-cell-therapy-for-back-pain-herniated-disc/)
+
+For what we coordinate in Cancún, one joint costs **$2,300 USD**, with 56 million stem cells, and two joints
+**$4,250 USD**. The full list is on the [prices page](/en/pricing/).
 
 ## Is it right for your case?
 

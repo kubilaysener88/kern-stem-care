@@ -5,6 +5,7 @@ description: 'Cuáles son los riesgos reales de la terapia con células madre, p
 lang: 'es'
 translationKey: 'stem-cell-therapy-safety'
 pubDate: 2026-09-03
+updatedDate: 2026-12-09
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -14,7 +15,9 @@ draft: false
 
 ## Respuesta corta
 
-Sí — cuando la realiza un médico con licencia, usando células con origen y trazabilidad correctas, en un laboratorio acreditado. El verdadero peligro casi nunca está en la terapia en sí, sino en clínicas sin licencia que recortan procesos de origen celular, esterilidad o supervisión médica. Saber distinguir eso es lo mejor que puedes hacer para protegerte.
+Tiene riesgos reales, en su mayoría leves — y qué tan segura sea para ti depende mucho de quién prepara y aplica las células. Los efectos comunes son dolor, inflamación o moretones donde entró la inyección, a veces con uno o dos días de cansancio o febrícula; suelen pasar en una semana. Los graves — infección, una reacción inmune o crecimiento de tejido donde no debe — son poco frecuentes, y las complicaciones más serias que se han documentado se han ligado sobre todo a clínicas con poca supervisión sobre cómo se obtienen, prueban y mantienen estériles las células. Ningún proveedor puede eliminar el riesgo. Un médico con licencia, un laboratorio con licencia y un certificado del lote celular hacen mucho menos probables los riesgos graves.
+
+¿Estás evaluando una clínica en México? En [¿Es seguro ponerse células madre en México?](/es/blog/es-seguro-ponerse-celulas-madre-en-mexico/) explicamos qué revisa la COFEPRIS y los casos documentados.
 
 ## Qué significa realmente "terapia con células madre" aquí
 
@@ -35,7 +38,7 @@ Ninguno de estos riesgos desaparece por completo con un buen proveedor — pero 
 
 ## Por qué algunas clínicas son más riesgosas que otras
 
-Autoridades reguladoras y organizaciones de seguridad del paciente han señalado repetidamente el "turismo de células madre" — pacientes que viajan a tratarse en clínicas con poca supervisión — como el factor común detrás de las complicaciones más graves. La terapia en sí no es el peligro; **quién la aplica y cómo**, sí lo es.
+Autoridades reguladoras y organizaciones de seguridad del paciente han señalado repetidamente el "turismo de células madre" — pacientes que viajan a tratarse en clínicas con poca supervisión — como el factor común detrás de las complicaciones más graves. Eso no vuelve a la terapia libre de riesgos — los de arriba existen en cualquier lugar —, pero explica por qué **quién la aplica y cómo** importa más que cualquier folleto.
 
 ## Cómo distinguir una clínica legítima de una riesgosa
 
@@ -64,9 +67,10 @@ propia red, antes de pedirte que confíes en nadie:
   enfermedades infecciosas, citometría de flujo para viabilidad e identidad celular, análisis
   de cariotipo para estabilidad genética y tamizaje de expresión de oncogenes. Cada uno se
   entrega con su propio Certificado de Calidad firmado.
-- **Los médicos.** Cada médico tratante de la red aparece con su *cédula profesional* — el
-  Dr. Luigi Palermo (7606055) y el Dr. Fernando José Núñez Prouxl (10566813) — para que puedas
-  consultarlos en el registro del gobierno sin preguntarnos.
+- **Los médicos.** Cada médico tratante de la red aparece con su *cédula profesional* — la
+  Dra. Beleguí Sánchez Guzmán (11082915), que atiende a los pacientes que coordinamos en Cancún,
+  y el Dr. Luigi Palermo (7606055) y el Dr. Fernando José Núñez Prouxl (10566813) en Playa del
+  Carmen — para que puedas consultarlos en el registro del gobierno sin preguntarnos.
 - **La evaluación.** Es con el médico tratante, en videoconsulta, antes de que pagues y antes
   de que compres un vuelo. Ese es el paso donde un médico detecta los casos en que una terapia
   no es adecuada — y si la respuesta es no, no te costó nada.

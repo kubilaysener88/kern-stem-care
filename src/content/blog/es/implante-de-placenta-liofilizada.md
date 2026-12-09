@@ -1,11 +1,11 @@
 ---
-title: 'Implante de placenta liofilizada: qué es, qué dice la investigación y cuánto cuesta'
-metaTitle: 'Placenta liofilizada: qué es y cuánto cuesta'
-description: 'Qué es el implante de placenta liofilizada, qué muestra la investigación publicada — y qué no —, cuánto cuesta en Cancún y para quién se explora.'
+title: 'Implante de placenta liofilizada: para qué sirve, qué dice la investigación y cuánto cuesta'
+metaTitle: 'Implante de placenta: para qué sirve y precio'
+description: 'Para qué sirve el implante de placenta liofilizada, qué muestra la investigación — y qué no — y cuánto cuesta en Cancún: $880 USD por aplicación.'
 lang: 'es'
 translationKey: 'freeze-dried-placenta-therapy'
 pubDate: 2026-09-21
-updatedDate: 2026-10-21
+updatedDate: 2026-12-09
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -15,7 +15,7 @@ draft: false
 
 ## Respuesta corta
 
-El **[implante de placenta liofilizada](/es/services/placenta/)** es una preparación de tejido placentario deshidratado en frío, aplicada mediante inyecciones subdérmicas en el abdomen bajo, no por vía intravenosa. Es la menos consolidada de las cuatro: la evidencia publicada es más delgada que la de células madre o exosomas, y viene sobre todo de ensayos pequeños con extracto placentario para síntomas de la menopausia — la mayoría con un suplemento **oral** de origen porcino, y unos pocos con un extracto **humano inyectado**, por lo general varias veces por semana. Nada de eso se traslada automáticamente al producto y al esquema que se aplican aquí. Cuesta **$880 USD** por aplicación y no está aprobado para ninguna condición específica.
+El **[implante de placenta liofilizada](/es/services/placenta/)** es una preparación de tejido placentario deshidratado en frío, aplicada mediante inyecciones subdérmicas en el abdomen bajo, no por vía intravenosa. **¿Para qué sirve?** Se explora como apoyo al bienestar general — energía, metabolismo y equilibrio hormonal —, y esas son áreas de exploración, no indicaciones establecidas. Es la menos consolidada de las cuatro: la evidencia publicada es más delgada que la de células madre o exosomas, y viene sobre todo de ensayos pequeños con extracto placentario para síntomas de la menopausia — la mayoría con un suplemento **oral** de origen porcino, y unos pocos con un extracto **humano inyectado**, por lo general varias veces por semana. Nada de eso se traslada automáticamente al producto y al esquema que se aplican aquí. Cuesta **$880 USD** por aplicación y no está aprobado para ninguna condición específica.
 
 ## Qué es el implante de placenta liofilizada
 

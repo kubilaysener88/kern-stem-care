@@ -5,7 +5,7 @@ description: 'A regenerative-medicine trip to Cancún, step by step: evaluation 
 lang: 'en'
 translationKey: 'medical-travel-cancun'
 pubDate: 2026-06-24
-updatedDate: 2026-09-05
+updatedDate: 2026-12-09
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -20,8 +20,12 @@ draft: false
    on a call — and a bilingual coordinator replies within 24 hours, Monday to Saturday. We
    route your case to the partner physician best suited to it, who reviews it and explains
    what is realistic for your situation.
-2. **Written, itemized quote.** You see exactly what's included and who you pay.
-3. **Plan the trip.** We coordinate flights guidance, lodging and appointment dates.
+2. **Written, itemized quote.** You see exactly what's included and who you pay. It is good for
+   30 days, and you pay it in full by 4pm the day before your application — that is the cut-off
+   for placing the order with the laboratory.
+3. **Plan the trip.** We set the appointment dates and advise on flights; we can book the
+   flights for you if you prefer, and the fare is yours. The hotel is your choice — book it
+   yourself, or ask us for a trusted option near the clinic.
 
 For the full step-by-step breakdown, see our **[International Patients](/en/process/)** page.
 
@@ -46,8 +50,9 @@ Ready to plan your trip? [Request a free evaluation →](/en/estimate/)
 
 ## After you return home
 
-We help you with discharge instructions and stay in touch for follow-up. Remember that
-results vary from person to person and no outcome is guaranteed.
+You leave with the treating physician's aftercare instructions, and your coordinator stays
+reachable for questions once you are home. Medical follow-up there is not part of the quote, and
+any further application a physician recommends is quoted separately. Remember that results vary from person to person and no outcome is guaranteed.
 
 ## What to bring
 
@@ -76,9 +81,9 @@ the trip back to the hotel makes the whole thing easier.
 ### Is Cancún safe for medical travel?
 Cancún is Mexico's leading international tourist destination, with direct flights of two to
 four hours from most major U.S. and Canadian cities — a city built around international
-visitors, with the infrastructure that comes with that. Your coordinator arranges lodging near
-the clinic and stays reachable throughout your stay, so you are not navigating an unfamiliar
-city on your own.
+visitors, with the infrastructure that comes with that. If you would like, your coordinator suggests a
+trusted hotel near the clinic, and stays reachable throughout your stay, so you are not
+navigating an unfamiliar city on your own.
 
 ## Further reading
 
@@ -86,5 +91,6 @@ city on your own.
 
 ## How Kern Stem Care helps
 
-One bilingual coordinator handles vetting, travel, lodging and appointments from your first
-call to follow-up — so you can focus on your health. Request a free evaluation to start.
+One bilingual coordinator handles the vetting and the appointments, and as much of the travel
+as you want to hand over, from your first message to your flight home — so you can focus on your
+health. Request a free evaluation to start.

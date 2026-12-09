@@ -1,10 +1,11 @@
 ---
 title: '¿Cuánto tiempo tardan en verse los resultados con la terapia con células madre?'
-metaTitle: '¿Cuánto tardan en verse los resultados?'
+metaTitle: 'Células madre: cuánto tardan en hacer efecto'
 description: 'Qué reportan los pacientes sobre su recuperación tras la terapia con células madre, por qué los resultados varían tanto y qué influye de verdad.'
 lang: 'es'
 translationKey: 'stem-cell-therapy-results-timeline'
 pubDate: 2026-09-03
+updatedDate: 2026-12-09
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -14,7 +15,7 @@ draft: false
 
 ## Respuesta corta
 
-No hay una sola línea de tiempo, y ningún proveedor legítimo puede prometerte una. Los relatos de pacientes varían mucho — algunas personas notan cambios en las primeras semanas, muchas reportan la mejora más notable entre los tres y seis meses, y algunas no notan una diferencia significativa en absoluto. Los resultados individuales varían, y la evaluación de tu médico — no una línea de tiempo genérica — es lo que debe formar tus expectativas.
+No hay una sola línea de tiempo, y ningún proveedor legítimo puede prometerte una. Los relatos de pacientes varían mucho — algunas personas notan cambios en las primeras semanas, muchas reportan la mejora más notable entre los tres y seis meses, y algunas no notan una diferencia significativa en absoluto. Los resultados individuales varían, y la evaluación de tu médico — no una línea de tiempo genérica — es lo que debe formar tus expectativas. Cuánto duran los efectos una vez que aparecen es otra pregunta: la respondemos en [¿cuánto duran los efectos de las células madre?](/es/blog/cuanto-duran-los-efectos-de-las-celulas-madre/)
 
 ## Por qué el rango es tan amplio
 
