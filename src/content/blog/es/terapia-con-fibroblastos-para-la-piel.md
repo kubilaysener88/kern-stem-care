@@ -16,24 +16,26 @@ draft: false
 ## Respuesta corta
 
 La **[terapia con fibroblastos](/es/services/fibroblasts/)** para la piel inyecta fibroblastos — las células
-que producen colágeno y construyen el tejido conectivo debajo de la piel — en la zona tratada. Sirve, sobre
-todo, para lo que más se ha estudiado: líneas de expresión, cicatrices de acné y contorno facial. En lo que
+que producen colágeno y construyen el tejido conectivo debajo de la piel — en la zona tratada. ¿Para qué sirve?
+Lo más estudiado es su uso en líneas de expresión, cicatrices de acné y contorno facial. En lo que
 coordinamos en Cancún cuesta **$850 USD** por una zona del rostro y **$1,500 USD** por rostro completo y cuello.
-En la versión más estudiada las células son del propio paciente, cultivadas en laboratorio a partir de una
-muestra pequeña de piel durante varias semanas; qué preparación usa tu protocolo, y si requiere una visita
-previa para tomar la muestra, te lo confirma el médico tratante en tu evaluación. **No es el mismo procedimiento** que un tratamiento de
+Los fibroblastos que se aplican en las clínicas de nuestra red son **de donante**: los prepara el
+laboratorio, así que no hace falta tomarte una muestra de piel ni esperar semanas de cultivo. Ten en cuenta
+que buena parte de la investigación publicada usa la otra versión — las células del propio paciente,
+cultivadas a partir de una muestra —, y sus resultados no se trasladan automáticamente a células de donante. **No es el mismo procedimiento** que un tratamiento de
 "fibroblastos de plasma" o "Plasma Pen", una técnica distinta, basada en un dispositivo, con la que muchas
 personas la confunden al buscar en internet — revisa la comparación más abajo antes de reservar cualquier cosa.
 En EE.UU., la FDA aprobó en 2011 un producto de fibroblastos del propio paciente, y solo para las arrugas
-nasolabiales; fuera de ese producto y ese uso, la terapia con fibroblastos se considera de investigación. Los
+nasolabiales; los fibroblastos de donante no tienen esa aprobación y se consideran de investigación. Los
 resultados varían.
 
 ## Qué dice la investigación
 
 - **Mecanismo.** Los fibroblastos son las células que trabajan en la dermis: producen colágeno y elastina y
-  reconstruyen el tejido conectivo después de una lesión. La terapia autóloga con fibroblastos cultiva las
-  propias células del paciente a partir de una muestra pequeña de piel y luego las reintroduce en la zona
-  tratada, sumándose a esa población de células productoras de colágeno.
+  reconstruyen el tejido conectivo después de una lesión. La terapia con fibroblastos suma células
+  productoras de colágeno a esa población. Hay dos versiones: la autóloga, que cultiva las propias células del
+  paciente a partir de una muestra pequeña de piel, y la de donante, que el laboratorio prepara de antemano —
+  esta última es la que se aplica en nuestra red.
 - **Resultados reportados.** Estudios clínicos sobre inyecciones de fibroblastos cultivados autólogos reportan
   mejoras en líneas de expresión, cicatrices de acné y defectos de contorno facial, generalmente descritos como
   seguros y sin efectos adversos graves en las poblaciones estudiadas.
@@ -49,7 +51,7 @@ procedimientos distintos:
 
 | | Terapia con fibroblastos (células) | "Fibroblastos de plasma" / Plasma Pen |
 |---|---|---|
-| Qué es | Células de la piel productoras de colágeno, inyectadas en la piel | Un dispositivo de mano que usa un arco eléctrico para crear microlesiones controladas |
+| Qué es | Fibroblastos de donante — células productoras de colágeno — preparados en laboratorio e inyectados en la piel | Un dispositivo de mano que usa un arco eléctrico para crear microlesiones controladas |
 | Cómo funciona | Suma células productoras de colágeno a la dermis | Activa la respuesta de cicatrización y contracción propia de la piel |
 | Se estudia para | Líneas de expresión, cicatrices de acné, contorno facial | Tensado de piel, sobre todo alrededor de los párpados |
 | Qué coordina Kern Stem Care | Esto — terapia celular a través de nuestra red aliada | Esto no; es un procedimiento distinto, sin células, que no coordinamos |
@@ -93,9 +95,15 @@ esperar para tu piel y objetivos específicos — consulta nuestra guía general
 ### ¿La terapia con fibroblastos está aprobada por la FDA?
 Solo un producto, para un solo uso. En 2011 la FDA aprobó LAVIV, hecho con fibroblastos cultivados del propio
 paciente, para arrugas nasolabiales moderadas a severas en adultos; su etiqueta indica que su seguridad y
-eficacia en otras zonas del rostro no están establecidas. Fuera de eso, la terapia con fibroblastos no está
-aprobada por la FDA ni por Health Canada y se considera de investigación. Los resultados varían y no se
+eficacia en otras zonas del rostro no están establecidas. Los fibroblastos de donante que se aplican en nuestra red no están
+aprobados por la FDA ni por Health Canada y se consideran de investigación. Los resultados varían y no se
 garantiza ninguno.
+
+### ¿Que las células sean de donante cambia algo?
+Sí, dos cosas. La práctica: no necesitas una visita previa para tomar una muestra, y la aplicación cabe en un
+solo viaje. La de seguridad: con células de donante, una reacción inmune es más probable que con células
+propias, así que el lote debe venir con su certificado de análisis — origen, pruebas de enfermedades
+infecciosas y esterilidad —, y el médico tratante revisa ese riesgo contigo en la evaluación.
 
 ### ¿Puedo hacerme un tratamiento de "fibroblastos de plasma" (Plasma Pen) con Kern Stem Care?
 No. Coordinamos el acceso a la terapia celular con fibroblastos descrita arriba, aplicada por médicos con
@@ -103,8 +111,9 @@ licencia en nuestras clínicas aliadas. Un tratamiento con Plasma Pen es un proc
 dispositivo, y no forma parte de lo que coordinamos.
 
 ### ¿Duele?
-Las inyecciones — y, si tu protocolo usa tus propias células, la toma de la muestra — son procedimientos
-menores, normalmente realizados con anestesia local; se reporta comúnmente enrojecimiento o sensibilidad leve por uno o dos días. Tu médico revisa
+Las inyecciones son un procedimiento menor, normalmente realizado con anestesia local; se reporta comúnmente
+enrojecimiento o sensibilidad leve por uno o dos días. Como las células son de donante, no se te toma ninguna
+muestra de piel. Tu médico revisa
 los riesgos específicos contigo antes del tratamiento.
 
 ## Para saber más

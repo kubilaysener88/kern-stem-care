@@ -292,7 +292,7 @@ const en: PagesSet = {
       head: { therapy: 'Therapy', studied: 'Studied mainly for', from: 'From' },
       rows: [
         { therapy: 'Stem cells', studied: 'Joint and orthopedic cases, and systemic wellness given intravenously', from: '$2,300' },
-        { therapy: 'Exosomes', studied: 'Recovery, skin quality, immune wellness. Contains no living cells', from: '$970' },
+        { therapy: 'Exosomes', studied: 'Recovery and skin quality. Contains no living cells', from: '$970' },
         { therapy: 'Fibroblasts', studied: 'Skin quality and facial work — these are the cells that build collagen', from: '$850' },
         { therapy: 'Freeze-dried placenta', studied: 'Placed as subdermal injections rather than infused', from: '$880' },
       ],
@@ -315,7 +315,7 @@ const en: PagesSet = {
         body:
           'A joint application uses <strong>56 million cells per joint treated</strong> — always that figure, whatever you weigh — so a two-joint application is 112 million. Body weight enters the calculation only for the anti-aging and general-wellness application, which goes in intravenously at <strong>2 million cells per kilogram</strong>: a 70 kg (154 lb) patient receives around 140 million. Injections can be ultrasound-guided depending on the area being treated. Cell count is the figure most patients are never given, and it is what determines what a price actually buys, so it is worth asking anywhere you compare us. The treating physician confirms the number for your own case in writing at your evaluation, and the laboratory ships every batch with a signed Certificate of Quality. The counts sit next to the figures on our <a href="/en/pricing/">prices page</a>.',
       },
-      { h2: 'Ideal for those who:', body: '<ul><li><strong>Live with joint or orthopedic pain</strong> — cartilage wear, tendon and joint discomfort, or loss of mobility.</li><li><strong>Are recovering from a sports injury</strong> — active patients and athletes looking to heal soft tissue.</li><li><strong>Want to strengthen their immune system</strong> — to feel more energetic and resilient.</li><li><strong>Want to slow aging and regain vitality</strong> — energy, wellbeing, and quality of life.</li><li><strong>Are older adults</strong> — who want to preserve their mobility, independence, and quality of life.</li></ul><p>If you recognize yourself in any of these, the treating physician will confirm it with you during your evaluation.</p>' },
+      { h2: 'Ideal for those who:', body: '<ul><li><strong>Live with joint or orthopedic pain</strong> — cartilage wear, tendon and joint discomfort, or loss of mobility.</li><li><strong>Are recovering from a sports injury</strong> — active patients and athletes looking to heal soft tissue.</li><li><strong>Want to slow aging and regain vitality</strong> — energy, wellbeing, and quality of life.</li><li><strong>Are older adults</strong> — who want to preserve their mobility, independence, and quality of life.</li></ul><p>If you recognize yourself in any of these, the treating physician will confirm it with you during your evaluation.</p>' },
     ],
     disclaimer: investigationalEN,
   },
@@ -334,7 +334,7 @@ const en: PagesSet = {
         body:
           'Exosome preparations are measured in particles rather than cells. The counts coordinated in our network are <strong>5 billion</strong>, <strong>15 billion</strong> ultrapurified, and <strong>20 billion</strong>, and each sits next to its figure on our <a href="/en/pricing/">prices page</a>. Which one suits your case, if any does, is confirmed by the treating physician at your evaluation.',
       },
-      { h2: 'Ideal for those who:', body: '<ul><li><strong>Want to boost their recovery</strong> — often alongside other cellular therapies.</li><li><strong>Want to improve their skin quality</strong> — glow, texture, and rejuvenation.</li><li><strong>Want to support their immune wellness</strong> — to feel more resilient and energetic.</li><li><strong>Want to slow aging and gain vitality</strong> — energy and overall wellbeing.</li></ul><p>If you recognize yourself in any of these, the treating physician will confirm it with you during your evaluation.</p>' },
+      { h2: 'Ideal for those who:', body: '<ul><li><strong>Want to boost their recovery</strong> — often alongside other cellular therapies.</li><li><strong>Want to improve their skin quality</strong> — glow, texture, and rejuvenation.</li><li><strong>Want to slow aging and gain vitality</strong> — energy and overall wellbeing.</li></ul><p>If you recognize yourself in any of these, the treating physician will confirm it with you during your evaluation.</p>' },
     ],
     disclaimer: investigationalEN,
   },
@@ -708,7 +708,7 @@ const es: PagesSet = {
       head: { therapy: 'Terapia', studied: 'Se estudia sobre todo para', from: 'Desde' },
       rows: [
         { therapy: 'Células madre', studied: 'Casos articulares y ortopédicos, y bienestar sistémico por vía intravenosa', from: '$2,300' },
-        { therapy: 'Exosomas', studied: 'Recuperación, calidad de la piel, bienestar inmune. No contiene células vivas', from: '$970' },
+        { therapy: 'Exosomas', studied: 'Recuperación y calidad de la piel. No contiene células vivas', from: '$970' },
         { therapy: 'Fibroblastos', studied: 'Calidad de la piel y trabajo facial — son las células que forman el colágeno', from: '$850' },
         { therapy: 'Placenta liofilizada', studied: 'Se aplica en inyecciones subdérmicas, no en infusión', from: '$880' },
       ],
@@ -731,7 +731,7 @@ const es: PagesSet = {
         body:
           'Una aplicación articular usa <strong>56 millones de células por articulación tratada</strong> — siempre esa cifra, pese lo que pese el paciente — así que una de dos articulaciones son 112 millones. El peso corporal entra en el cálculo únicamente en la aplicación de antienvejecimiento y bienestar general, que se aplica por vía intravenosa a razón de <strong>2 millones de células por kilogramo</strong>: un paciente de 70 kg (154 lb) recibe alrededor de 140 millones. Las inyecciones pueden ser guiadas por ultrasonido según la zona que se vaya a tratar. El conteo celular es la cifra que casi nunca le dan al paciente, y es la que determina qué compra un precio, así que vale la pena preguntarla en cualquier lugar con el que nos compares. El médico tratante confirma por escrito la de tu caso durante la evaluación, y el laboratorio envía cada lote con su Certificado de Calidad firmado. Los conteos están junto a las cifras en nuestra <a href="/es/precios/">página de precios</a>.',
       },
-      { h2: 'Ideal para quienes:', body: '<ul><li><strong>Sufren dolor articular u ortopédico</strong> — desgaste de cartílago, molestias en tendones y articulaciones, o pérdida de movilidad.</li><li><strong>Se recuperan de una lesión deportiva</strong> — pacientes activos y atletas que buscan sanar tejidos blandos.</li><li><strong>Quieren reforzar su sistema inmunológico</strong> — para sentirse con más energía y defensas.</li><li><strong>Buscan frenar el envejecimiento y recuperar vitalidad</strong> — energía, bienestar y calidad de vida.</li><li><strong>Son adultos mayores</strong> — que desean conservar su movilidad, independencia y calidad de vida.</li></ul><p>Si te identificas con alguno de estos casos, el médico tratante lo confirmará contigo durante tu evaluación.</p>' },
+      { h2: 'Ideal para quienes:', body: '<ul><li><strong>Sufren dolor articular u ortopédico</strong> — desgaste de cartílago, molestias en tendones y articulaciones, o pérdida de movilidad.</li><li><strong>Se recuperan de una lesión deportiva</strong> — pacientes activos y atletas que buscan sanar tejidos blandos.</li><li><strong>Buscan frenar el envejecimiento y recuperar vitalidad</strong> — energía, bienestar y calidad de vida.</li><li><strong>Son adultos mayores</strong> — que desean conservar su movilidad, independencia y calidad de vida.</li></ul><p>Si te identificas con alguno de estos casos, el médico tratante lo confirmará contigo durante tu evaluación.</p>' },
     ],
     disclaimer: investigationalES,
   },
@@ -750,7 +750,7 @@ const es: PagesSet = {
         body:
           'Las preparaciones de exosomas se miden en partículas, no en células. Los conteos que coordinamos en nuestra red son <strong>5 mil millones</strong>, <strong>15 mil millones</strong> ultrapurificados y <strong>20 mil millones</strong>, y cada uno aparece con su cifra en nuestra <a href="/es/precios/">página de precios</a>. Cuál corresponde a tu caso, si alguno corresponde, lo confirma el médico tratante en tu evaluación.',
       },
-      { h2: 'Ideal para quienes:', body: '<ul><li><strong>Buscan potenciar su recuperación</strong> — a menudo en combinación con otras terapias celulares.</li><li><strong>Quieren mejorar la calidad de su piel</strong> — luminosidad, textura y rejuvenecimiento.</li><li><strong>Quieren apoyar su bienestar inmunológico</strong> — para sentirse con más defensas y energía.</li><li><strong>Buscan frenar el envejecimiento y ganar vitalidad</strong> — energía y bienestar general.</li></ul><p>Si te identificas con alguno de estos casos, el médico tratante lo confirmará contigo durante tu evaluación.</p>' },
+      { h2: 'Ideal para quienes:', body: '<ul><li><strong>Buscan potenciar su recuperación</strong> — a menudo en combinación con otras terapias celulares.</li><li><strong>Quieren mejorar la calidad de su piel</strong> — luminosidad, textura y rejuvenecimiento.</li><li><strong>Buscan frenar el envejecimiento y ganar vitalidad</strong> — energía y bienestar general.</li></ul><p>Si te identificas con alguno de estos casos, el médico tratante lo confirmará contigo durante tu evaluación.</p>' },
     ],
     disclaimer: investigationalES,
   },

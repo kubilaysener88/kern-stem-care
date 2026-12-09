@@ -18,20 +18,21 @@ draft: false
 **[Fibroblast therapy](/en/services/fibroblasts/)** for skin injects fibroblasts — the cells that produce
 collagen and build the connective tissue under your skin — into the treated area. It's studied mainly for
 wrinkles, acne scars, and facial contour, and for what we coordinate in Cancún it costs **$850 USD** for one area
-of the face and **$1,500 USD** for the full face and neck. In the best-studied version the cells are the
-patient's own, grown in a lab from a small skin sample over several weeks; which preparation your protocol uses,
-and whether it needs an earlier visit to take a sample, is something the treating physician confirms at your
-evaluation. It is **not the same
+of the face and **$1,500 USD** for the full face and neck. The fibroblasts applied at the clinics in our network
+are **donor cells**: the laboratory prepares them, so no skin sample is taken from you and there are no weeks of
+culture to wait for. Bear in mind that much of the published research uses the other version — the patient's
+own cells, grown from a sample — and its results do not automatically carry over to donor cells. It is **not the same
 procedure** as a "plasma fibroblast" or "Plasma Pen" treatment, a different, device-based technique that many
 patients confuse it with online — see the comparison below before you book anything. In the U.S., the FDA has
 approved one product of a patient's own cultured fibroblasts, in 2011, and only for nasolabial fold wrinkles;
-outside that product and that use, fibroblast therapy is considered investigational. Results vary.
+donor fibroblasts do not have that approval and are considered investigational. Results vary.
 
 ## What the research says
 
 - **Mechanism.** Fibroblasts are the working cells of the dermis: they produce collagen and elastin and rebuild
-  connective tissue after injury. Autologous fibroblast therapy cultures a patient's own cells from a small skin
-  sample, then re-introduces them into the treated area to add to that collagen-producing population.
+  connective tissue after injury. Fibroblast therapy adds collagen-producing cells to that
+  population. There are two versions: autologous, which grows the patient's own cells from a small skin sample,
+  and donor, which the laboratory prepares in advance — the latter is the one applied in our network.
 - **Reported outcomes.** Clinical studies on autologous cultured fibroblast injections report improvements in
   wrinkles, acne scars, and facial contour defects, generally described as safe with no serious adverse effects
   in the populations studied.
@@ -47,7 +48,7 @@ procedures:
 
 | | Fibroblast cell therapy | "Plasma fibroblast" / Plasma Pen |
 |---|---|---|
-| What it is | Collagen-producing skin cells, injected into the skin | A handheld device that uses an electrical arc to create controlled micro-injuries |
+| What it is | Donor fibroblasts — collagen-producing cells — prepared in a lab and injected into the skin | A handheld device that uses an electrical arc to create controlled micro-injuries |
 | How it works | Adds collagen-producing cells to the dermis | Triggers the skin's own wound-healing and contraction response |
 | Studied for | Wrinkles, acne scars, facial contour | Skin tightening, especially around the eyelids |
 | What Kern Stem Care coordinates | This — cell-based therapy through our partner network | Not this; it's a different, non-cellular procedure we don't coordinate |
@@ -89,8 +90,14 @@ your specific skin and goals — see our general guide on
 ### Is fibroblast therapy FDA-approved?
 Only one product, for one use. In 2011 the FDA approved LAVIV, made from a patient's own cultured fibroblasts,
 for moderate to severe nasolabial fold wrinkles in adults; its label says its safety and efficacy elsewhere on
-the face have not been established. Beyond that, fibroblast therapy is not approved by the FDA or Health Canada
-and is considered investigational. Outcomes vary and no result is guaranteed.
+the face have not been established. The donor fibroblasts applied in our network are not approved by the FDA or Health
+Canada and are considered investigational. Outcomes vary and no result is guaranteed.
+
+### Does it matter that the cells come from a donor?
+Yes, in two ways. The practical one: you need no earlier visit to give a sample, and the application fits in a
+single trip. The safety one: with donor cells an immune reaction is more likely than with your own, so the batch
+should come with its certificate of analysis — source, infectious-disease testing and sterility — and the
+treating physician reviews that risk with you at your evaluation.
 
 ### Can I get a "plasma fibroblast" (Plasma Pen) treatment through Kern Stem Care?
 No. We coordinate access to the cell-based fibroblast therapy described above, delivered by licensed physicians
@@ -98,9 +105,8 @@ at our partner clinics. A Plasma Pen treatment is a different, device-based proc
 coordinate.
 
 ### Does it hurt?
-The injections — and, if your protocol uses your own cells, the sample collection — are minor procedures
-typically done under local anesthetic; mild
-redness or soreness for a day or two is commonly reported. Your physician reviews specific risks with you before
+The injections are a minor procedure, typically done under local anesthetic; mild redness or soreness for a
+day or two is commonly reported. Because the cells come from a donor, no skin sample is taken from you. Your physician reviews specific risks with you before
 treatment.
 
 ## Further reading
