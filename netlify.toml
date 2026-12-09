@@ -39,3 +39,31 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     # The site uses none of these APIs; deny them outright.
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+
+# Partner pages were renamed from placeholder slugs to the partner's name on
+# 2026-12-09 (Google was showing "partners/partner-clinic-2" for searches of
+# "y&h clinic"). The old URLs were indexed, so they redirect permanently.
+[[redirects]]
+  from = "/:lang/partners/partner-clinic-1/*"
+  to = "/:lang/partners/timeless-beauty/"
+  status = 301
+[[redirects]]
+  from = "/:lang/partners/partner-clinic-2/*"
+  to = "/:lang/partners/yh-clinic/"
+  status = 301
+[[redirects]]
+  from = "/:lang/partners/partner-lab-1/*"
+  to = "/:lang/partners/nao-biotechnology/"
+  status = 301
+[[redirects]]
+  from = "/:lang/partners/partner-clinic-1"
+  to = "/:lang/partners/timeless-beauty/"
+  status = 301
+[[redirects]]
+  from = "/:lang/partners/partner-clinic-2"
+  to = "/:lang/partners/yh-clinic/"
+  status = 301
+[[redirects]]
+  from = "/:lang/partners/partner-lab-1"
+  to = "/:lang/partners/nao-biotechnology/"
+  status = 301

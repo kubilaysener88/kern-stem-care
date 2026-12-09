@@ -107,12 +107,12 @@ const ROUTES = [
   // and alt-text problems hide, and Y&H Clinic went public with six photos.
   // Only the entries with real data are listed — the placeholder ones are
   // noindexed and unlinked, so they are not part of the public site.
-  '/en/partners/partner-clinic-1',
-  '/es/partners/partner-clinic-1',
-  '/en/partners/partner-clinic-2',
-  '/es/partners/partner-clinic-2',
-  '/en/partners/partner-lab-1',
-  '/es/partners/partner-lab-1',
+  '/en/partners/timeless-beauty',
+  '/es/partners/timeless-beauty',
+  '/en/partners/yh-clinic',
+  '/es/partners/yh-clinic',
+  '/en/partners/nao-biotechnology',
+  '/es/partners/nao-biotechnology',
   '/en/team/logistics-travel',
   '/es/team/logistics-travel',
 ];

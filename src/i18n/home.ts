@@ -96,6 +96,11 @@ export interface Partner {
       content on top of duplicate content, and two of these pages were being
       crawled and refused by Google because of it. */
   role?: string;
+  /** Search-result title (before " | Kern Stem Care") and description, when the
+      ones built from name + detail are weak: the generic detail was being cut
+      mid-word, and people searching a clinic by name look for its city. */
+  metaTitle?: string;
+  metaDescription?: string;
   /** Which of our therapies this partner works with, linked. Unique per
       partner, and it gives these otherwise-isolated pages outbound links. */
   handles?: { title: string; body: string };
@@ -542,7 +547,8 @@ const en: HomeContent = {
         icon: '🏥',
         name: 'Timeless Beauty',
         detail: 'Aesthetic, regenerative & longevity medicine · Playa del Carmen, Quintana Roo',
-        slug: 'partner-clinic-1',
+        slug: 'timeless-beauty',
+        metaDescription: 'Timeless Beauty in Playa del Carmen: aesthetic and regenerative medicine with Dr. Luigi Palermo and Dr. Fernando José Núñez Prouxl. Photos and licences.',
         image: '/assets/partners/luigi/luigi-1.jpg',
         body: 'Timeless Beauty is an integrative medical center in the Riviera Maya covering four disciplines: aesthetic medicine, regenerative medicine (exosomes, PRP, and cellular therapies), longevity medicine, and human performance. Led by Dr. Luigi Palermo, an Allergan Aesthetics Faculty Expert, alongside board-certified plastic surgeon Dr. Fernando José Núñez Prouxl.',
         physicians: [
@@ -571,7 +577,9 @@ const en: HomeContent = {
         icon: '🏥',
         name: 'Y&H Clinic',
         detail: 'Regenerative medicine & cellular therapy · Cancún, Quintana Roo',
-        slug: 'partner-clinic-2',
+        slug: 'yh-clinic',
+        metaTitle: 'Y&H Clinic Cancún — Partner clinic',
+        metaDescription: 'Y&H Clinic in Cancún: stem cells, exosomes and fibroblasts with Dra. Beleguí Sánchez Guzmán, cédula 11082915. Photos, physicians and how to verify them.',
         image: '/assets/partners/yh/yh-1.jpg',
       photos: [
         '/assets/partners/yh/yh-exterior-1.jpg',
@@ -604,7 +612,7 @@ const en: HomeContent = {
         icon: '🔬',
         name: 'NAO Biotechnology',
         detail: 'Cellular therapy laboratory · Licencia Sanitaria No. 2414150080080416',
-        slug: 'partner-lab-1',
+        slug: 'nao-biotechnology',
         image: '/assets/partners/nao-laboratorio.jpg',
         body: 'NAO Biotechnology processes and tests every cell batch before it ships: microbiological screening (bacteria, mycoplasma, fungi/yeast), a full infectious-disease serology panel (Hepatitis B/C, HIV I/II, SARS-CoV-2, Chlamydia, VDRL), flow cytometry for cell viability and identity markers, karyotype analysis for genetic stability, and oncogene-expression screening. Each batch ships with its own signed Certificate of Quality.',
         qualityLead: { name: 'Teresita Irais Álvarez Olvera', credential: 'Cédula Profesional 10506533', role: 'Biologist' },
@@ -1019,7 +1027,8 @@ const es: HomeContent = {
         icon: '🏥',
         name: 'Timeless Beauty',
         detail: 'Medicina estética, regenerativa y de longevidad · Playa del Carmen, Quintana Roo',
-        slug: 'partner-clinic-1',
+        slug: 'timeless-beauty',
+        metaDescription: 'Timeless Beauty en Playa del Carmen: medicina estética y regenerativa con el Dr. Luigi Palermo y el Dr. Fernando José Núñez Prouxl. Fotos y cédulas.',
         image: '/assets/partners/luigi/luigi-1.jpg',
         body: 'Timeless Beauty es un centro médico integral en la Riviera Maya con cuatro disciplinas: medicina estética, medicina regenerativa (exosomas, PRP y terapias celulares), medicina de longevidad, y rendimiento humano. Liderado por el Dr. Luigi Palermo, Educador recomendado por Allergan Aesthetics, junto con el cirujano plástico certificado Dr. Fernando José Núñez Prouxl.',
         physicians: [
@@ -1048,7 +1057,9 @@ const es: HomeContent = {
         icon: '🏥',
         name: 'Y&H Clinic',
         detail: 'Medicina regenerativa y terapia celular · Cancún, Quintana Roo',
-        slug: 'partner-clinic-2',
+        slug: 'yh-clinic',
+        metaTitle: 'Y&H Clinic Cancún — Clínica aliada',
+        metaDescription: 'Y&H Clinic en Cancún: células madre, exosomas y fibroblastos con la Dra. Beleguí Sánchez Guzmán, cédula 11082915. Fotos, médicos y cómo verificarlos.',
         image: '/assets/partners/yh/yh-1.jpg',
       photos: [
         '/assets/partners/yh/yh-exterior-1.jpg',
@@ -1081,7 +1092,7 @@ const es: HomeContent = {
         icon: '🔬',
         name: 'NAO Biotechnology',
         detail: 'Laboratorio de terapia celular · Licencia Sanitaria No. 2414150080080416',
-        slug: 'partner-lab-1',
+        slug: 'nao-biotechnology',
         image: '/assets/partners/nao-laboratorio.jpg',
         body: 'NAO Biotechnology procesa y analiza cada lote de células antes de enviarlo: tamizaje microbiológico (bacterias, micoplasma, hongos y levaduras), panel completo de serología para enfermedades infecciosas (Hepatitis B/C, VIH I/II, SARS-CoV-2, Chlamydia, VDRL), citometría de flujo para viabilidad e identidad celular, análisis de cariotipo para estabilidad genética, y tamizaje de expresión de oncogenes. Cada lote se entrega con su propio Certificado de Calidad firmado.',
         qualityLead: { name: 'Teresita Irais Álvarez Olvera', credential: 'Cédula Profesional 10506533', role: 'Bióloga' },
