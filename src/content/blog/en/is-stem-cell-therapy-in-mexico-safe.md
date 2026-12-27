@@ -5,6 +5,7 @@ description: 'In 55 IV trials with 2,696 patients, fever was the only side effec
 lang: 'en'
 translationKey: 'stem-cell-therapy-mexico-safety'
 pubDate: 2026-10-27
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -105,7 +106,7 @@ These are specific to travelling for treatment, and they are the easiest to plan
   Ask the treating physician how soon you can fly after your procedure, and plan to walk and drink
   water on the way.
 - **Follow-up once you are home.** Know before you leave who you contact if you get a fever,
-  swelling that grows instead of settling, or pain that worsens after 48 hours — and confirm that
+  swelling that grows instead of settling, or pain that is still worsening after 48 to 72 hours — and confirm that
   someone will answer.
 - **Your records.** Bring home a written summary of what you received: cell type, dose, batch
   number, and the name of the physician. Your own doctor will need it.
@@ -119,8 +120,7 @@ What the trip itself looks like, day by day, is in
 
 ## How Kern Stem Care handles this
 
-We are a coordination agency, not a clinic. The treatment is given by independent,
-government-licensed (COFEPRIS) physicians, with cells prepared by a licensed laboratory, and we
+We are a coordination agency, not a clinic. The treatment is given by independent physicians at government-licensed (COFEPRIS) clinics, with cells prepared by a licensed laboratory, and we
 publish the numbers so you can check them yourself:
 
 - The laboratory, NAO Biotechnology, operates under **Sanitary Licence No. 2414150080080416**, and
@@ -142,8 +142,7 @@ covers the establishment, not the treatment's effectiveness.
 
 ### What are the most common side effects?
 Soreness, swelling or bruising where the cells were injected, and sometimes a mild fever or tiredness
-for a day or two. A fever that climbs, or swelling and pain that get worse after 48 hours, are not
-typical and should be reported to the physician right away.
+for a day or two. Swelling or pain that is still getting worse after 48 to 72 hours is not typical: call the physician that same day. After a joint injection, fever, chills, a hot and very swollen joint, or one you cannot move or put weight on need [urgent medical care](/en/blog/pain-worse-before-better-stem-cell-therapy/).
 
 ### Is Cancún itself safe to travel to for treatment?
 Millions of international visitors travel to Cancún every year. Check your government's current

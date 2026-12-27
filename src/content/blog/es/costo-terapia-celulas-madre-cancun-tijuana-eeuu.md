@@ -5,6 +5,7 @@ description: 'Por qué las cotizaciones de células madre varían tanto entre Ca
 lang: 'es'
 translationKey: 'stem-cell-cost-destination-comparison'
 pubDate: 2026-09-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -15,13 +16,29 @@ draft: false
 
 ## Respuesta corta
 
-Si comparas cotizaciones de **[terapia con células madre](/es/services/stem-cells/)** entre Cancún, Tijuana y
-alguna clínica en Estados Unidos, vas a encontrar números muy distintos. Esa diferencia no depende realmente
-de la ciudad — depende de cuatro cosas: la licencia y los estándares de origen celular del laboratorio, la
+Por una rodilla, las clínicas de Estados Unidos que dieron precio promediaban **$5,156 USD** en un estudio publicado
+en 2018. En nuestra red en Cancún, la **[terapia con células madre](/es/services/stem-cells/)** cuesta **$2,300 USD**
+por una articulación y $4,250 por dos rodillas, codos u hombros. De Tijuana no encontramos un estudio comparable: si
+lees un "precio promedio en Tijuana", revisa de dónde sale.
+
+La diferencia no depende realmente de la ciudad — depende de cuatro cosas: la licencia y los estándares de origen celular del laboratorio, la
 experiencia del médico tratante, la complejidad del protocolo, y el marco regulatorio de cada país, que define
 qué se puede ofrecer legalmente y bajo qué supervisión. Un precio más bajo porque un laboratorio se saltó
 alguno de esos puntos no es un descuento. Consulta lo que publicamos para nuestra propia red en Cancún en
 [nuestro desglose completo de costos](/es/blog/cuanto-cuesta-la-terapia-con-celulas-madre-en-mexico/).
+
+## Los precios, lado a lado
+
+| Dónde | Precio por una rodilla | De dónde sale la cifra |
+| --- | --- | --- |
+| Estados Unidos | $5,156 USD en promedio | 65 centros que dieron precio a los investigadores, en un [estudio publicado en 2018](https://doi.org/10.1055/s-0037-1604443) |
+| Cancún, nuestra red | $2,300 USD, con 56 millones de células | Nuestra [lista de precios](/es/precios/) publicada |
+| Tijuana | No encontramos un promedio confiable | Pide a cada clínica una cotización desglosada por escrito |
+
+Dos advertencias. La cifra de Estados Unidos ya tiene varios años y esas clínicas pueden usar otro tipo o cantidad de células:
+sirve de referencia, no es una comparación entre iguales. Y la nuestra deja fuera vuelos, hotel, comidas y traslados,
+que sí cuentan en tu total: los repasamos en
+[células madre en la rodilla: precio](/es/blog/celulas-madre-rodilla-precio/).
 
 ## Por qué el precio en EE.UU. se ve tan distinto
 
@@ -43,7 +60,7 @@ sesiones requiere el protocolo. **La ciudad donde está una clínica no te dice 
 la licencia en regla** — eso se verifica clínica por clínica, en cualquier lugar, incluyendo Cancún. Una
 revisión de literatura de 2022 sobre turismo de células madre a nivel internacional señala precisamente la
 falta de verificación independiente — no un destino en particular — como el factor de riesgo central para
-quienes viajan por estas terapias ([Lyons et al., 2022, *International Health*](https://pmc.ncbi.nlm.nih.gov/articles/PMC8890798/) — revisado por pares, Institutos Nacionales de Salud de EE. UU., NIH, en inglés).
+quienes viajan por estas terapias ([Lyons et al., 2022, *International Health*](https://pmc.ncbi.nlm.nih.gov/articles/PMC8890798/), en inglés).
 
 | Qué determina el precio | Por qué importa |
 | --- | --- |
@@ -72,7 +89,8 @@ es un producto distinto (y más riesgoso) que uno con licencia, sin importar de 
 ## Preguntas frecuentes
 
 ### ¿Es más barata la terapia con células madre en México que en EE.UU.?
-Las cotizaciones suelen ser más bajas, en buena parte porque la estructura regulatoria y de costos de
+Las cotizaciones suelen ser más bajas: $2,300 USD por una rodilla en nuestra red, frente a un promedio de $5,156 en
+centros de EE.UU. según un estudio publicado en 2018. Se debe en buena parte a que la estructura regulatoria y de costos de
 instalaciones es distinta para terapias que en EE.UU. se consideran de investigación. Pero "más barato" y
 "con licencia en regla" son dos preguntas distintas — verifica la segunda sin importar el número.
 
@@ -101,7 +119,10 @@ de alerta — no la ciudad.
 
 ## Para saber más
 
-- [International stem cell tourism: a critical literature review and evidence-based recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC8890798/) — Lyons S, Salgaonkar S, Flaherty GT, *International Health*, 2022 — revisado por pares, Institutos Nacionales de Salud de EE. UU. (NIH, en inglés)
+- [The Stem-Cell Market for the Treatment of Knee Osteoarthritis: A Patient Perspective](https://doi.org/10.1055/s-0037-1604443) — Piuzzi y col., *The Journal of Knee Surgery*, 2018 (en inglés)
+
+
+- [International stem cell tourism: a critical literature review and evidence-based recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC8890798/) — Lyons S, Salgaonkar S, Flaherty GT, *International Health*, 2022 (en inglés)
 
 ## Cómo ayuda Kern Stem Care
 

@@ -5,7 +5,7 @@ description: 'Qué muestra realmente la investigación sobre células madre mese
 lang: 'es'
 translationKey: 'stem-cell-therapy-arthritis-joint-pain'
 pubDate: 2026-09-07
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -17,12 +17,11 @@ draft: false
 ## Respuesta corta
 
 La **[terapia con células madre mesenquimales (MSC)](/es/services/stem-cells/)** para la artritis de rodilla y
-articulaciones es una de las aplicaciones más estudiadas de la terapia celular. Varias revisiones sistemáticas
-y metaanálisis de ensayos clínicos reportan mejoras significativas en dolor y función física tras la inyección
-intraarticular de MSC — pero los investigadores también son claros en que parte de esa mejora puede provenir
-del efecto placebo y otros factores contextuales, y que los datos de seguridad y eficacia a largo plazo de
-ensayos grandes todavía son limitados. No es una cura garantizada ni es adecuada para todos los casos — eso lo
-determina un médico certificado.
+articulaciones es una de las aplicaciones más estudiadas de la terapia celular, y lo que muestra es un **beneficio posible pero
+pequeño**. La revisión Cochrane de 2025, con siete ensayos y 445 personas, encontró alrededor de **1.2 puntos
+menos de dolor en una escala de 10** que con una inyección de placebo, hasta los seis meses y con evidencia de baja
+certeza. En el ensayo MILES, con 480 personas, no superó a la cortisona al año. No está demostrado que regenere la articulación, y no es
+adecuada para todos los casos — eso lo determina el médico tratante.
 
 ## Qué muestra realmente la investigación
 
@@ -46,8 +45,9 @@ determina un médico certificado.
 Lo que muestra la investigación — y quién suele ser candidato — cambia según la articulación. Lo explicamos
 por separado:
 
-- **Rodilla:** [¿las células madre regeneran el cartílago de la rodilla?](/es/blog/celulas-madre-regenerar-cartilago-rodilla/)
-  y [cuánto cuestan las células madre en la rodilla](/es/blog/celulas-madre-rodilla-precio/)
+- **Rodilla:** [¿las células madre regeneran el cartílago de la rodilla?](/es/blog/celulas-madre-regenerar-cartilago-rodilla/),
+  [cuánto cuestan](/es/blog/celulas-madre-rodilla-precio/)
+  y [cómo se comparan con la cortisona, el ácido hialurónico y el PRP](/es/blog/infiltracion-de-rodilla-cortisona-acido-hialuronico-prp-celulas-madre/)
 - **Cadera:** [células madre para la cadera](/es/blog/celulas-madre-para-la-cadera/)
 - **Hombro:** [células madre para el hombro y el manguito rotador](/es/blog/celulas-madre-para-hombro-manguito-rotador/)
 - **Columna:** [células madre para hernia de disco y columna](/es/blog/celulas-madre-para-hernia-de-disco-y-columna/)
@@ -96,11 +96,14 @@ diferencia.
 
 ## Para saber más
 
-- [Mesenchymal stem cells in knee osteoarthritis treatment: A systematic review and meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC7452318/) — revisado por pares, Institutos Nacionales de Salud de EE. UU. (NIH, en inglés)
-- [Contextual effects of mesenchymal stem cell injections for knee osteoarthritis: systematic review and meta-analysis of randomized controlled trials](https://pmc.ncbi.nlm.nih.gov/articles/PMC12487426/) — revisado por pares, Institutos Nacionales de Salud de EE. UU. (NIH, en inglés)
+- [Stem cell injections for osteoarthritis of the knee](https://doi.org/10.1002/14651858.CD013342.pub2) — Whittle y col., Cochrane, 2025 (en inglés)
+- [Cell-based versus corticosteroid injections for knee pain in osteoarthritis](https://doi.org/10.1038/s41591-023-02632-w) — Mautner y col., *Nature Medicine*, 2023, el ensayo MILES (en inglés)
+- [Mesenchymal stem cells in knee osteoarthritis treatment: A systematic review and meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC7452318/) — Song y col., *Journal of Orthopaedic Translation*, 2020 (en inglés)
+- [Contextual effects of mesenchymal stem cell injections for knee osteoarthritis: systematic review and meta-analysis of randomized controlled trials](https://pmc.ncbi.nlm.nih.gov/articles/PMC12487426/) — Yin y col., *Frontiers in Medicine*, 2025 (en inglés)
 
 ## Cómo ayuda Kern Stem Care
 
-Te conectamos con médicos con licencia gubernamental (COFEPRIS) que revisan tu caso específico, te explican
-resultados realistas y coordinan cada parte del viaje — para que tengas una respuesta clara antes de viajar,
-no un discurso de venta. Solicita una evaluación gratuita para comenzar.
+Te conectamos con médicos de clínicas con licencia gubernamental (COFEPRIS) que revisan tu caso específico y te explican resultados realistas, y nosotros coordinamos cada parte del viaje — para que tengas una respuesta clara antes de viajar,
+no un discurso de venta.
+
+[Obtén tu evaluación gratuita →](/es/cotizacion/)

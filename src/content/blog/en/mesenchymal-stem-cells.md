@@ -5,6 +5,7 @@ description: 'Mesenchymal stem cells are adult cells from cord tissue, fat or bo
 lang: 'en'
 translationKey: 'mesenchymal-stem-cells-explained'
 pubDate: 2026-12-04
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -172,7 +173,7 @@ the IV application, depending on weight.
 
 ## Have a physician review your case
 
-Send us your history and imaging. Government-licensed (COFEPRIS) physicians in our partner network tell
+Send us your history and imaging. Physicians at the government-licensed (COFEPRIS) clinics in our partner network tell
 you whether mesenchymal cells make sense for you, how many you would receive and by which route. We
 coordinate the clinic, the laboratory, the travel and the support in Cancún.
 

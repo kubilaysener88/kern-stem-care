@@ -5,7 +5,7 @@ description: 'Cómo regula México la terapia con células madre bajo COFEPRIS, 
 lang: 'es'
 translationKey: 'is-stem-cell-therapy-legal'
 pubDate: 2026-06-01
-updatedDate: 2026-09-05
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -17,9 +17,7 @@ draft: false
 ## Respuesta corta
 
 Sí. Las terapias regenerativas y celulares en México están reguladas por la autoridad sanitaria
-federal, **COFEPRIS**. Las clínicas, los médicos y los laboratorios de terapia celular necesitan
-licencia para operar, y recibir tratamiento de un proveedor con licencia es legal para un
-paciente que viaja.
+federal, **COFEPRIS**. Las clínicas y los laboratorios de terapia celular necesitan una licencia de COFEPRIS, los médicos necesitan una *cédula profesional*, y recibir tratamiento de quien las tiene es legal para un paciente que viaja.
 
 La pregunta difícil no es si el campo es legal. Es si *la clínica que tienes enfrente* tiene
 licencia — y eso resulta mucho más difícil de comprobar de lo que va a admitir quien te está
@@ -45,6 +43,7 @@ que aparecen son:
 | --- | --- |
 | Medicina regenerativa | Aplicar tratamientos regenerativos |
 | Banco de células progenitoras o troncales | Almacenar y resguardar las células |
+| Centro de colecta | Obtener las células del donante o del paciente |
 | Disposición y banco … con fines de trasplante | Manejo y resguardo para trasplante |
 
 Una clínica que aplica el tratamiento y un laboratorio que prepara las células necesitan
@@ -82,9 +81,12 @@ el sitio del gobierno federal. Es el documento que casi todos los artículos sob
 dicen que consultes.
 
 Esto es lo que esos artículos no te dicen. **Lo descargamos en septiembre de 2026. Contiene 52
-establecimientos, y la licencia más reciente que aparece se emitió en 2018.**
+registros, y la licencia más reciente que aparece se emitió en 2018.** Son registros y no clínicas,
+porque un mismo establecimiento puede aparecer una vez por cada actividad que tiene autorizada. El
+reparto por estado está en
+[el mercado de terapia celular en México](/es/blog/mercado-de-terapia-celular-en-mexico/).
 
-| Año de emisión | Establecimientos listados |
+| Año de emisión | Registros |
 | --- | --- |
 | 2015 | 2 |
 | 2016 | 4 |
@@ -151,9 +153,7 @@ Las recorremos todas, con los registros, en
 ## Preguntas frecuentes
 
 ### ¿Es legal que un paciente de EE.UU. o Canadá reciba terapia con células madre en México?
-Sí — recibir tratamiento de un proveedor con licencia gubernamental (COFEPRIS) en México es
-legal. Lo que importa es si esa clínica, ese médico y ese laboratorio en particular tienen la
-licencia correcta, que es justo lo que verificamos antes de conectarte.
+Sí — recibir tratamiento en una clínica con licencia gubernamental (COFEPRIS) en México es legal. Lo que importa es si esa clínica y ese laboratorio en particular tienen la licencia correcta, y el médico una *cédula profesional* vigente, que es justo lo que verificamos antes de conectarte.
 
 ### ¿Es legal recibir en México una terapia que no está aprobada en mi país?
 Viajar por una atención que es de investigación o que aún no se aprueba en tu país es una
@@ -167,7 +167,7 @@ público y actualizado de licencias de establecimiento como sí lo hay para méd
 le pides el documento a la clínica y compruebas tú el nombre y la dirección.
 
 ### ¿"Con licencia gubernamental" significa que la terapia está aprobada?
-No — una licencia significa que la clínica, el médico o el laboratorio están autorizados para
+No — una licencia significa que la clínica o el laboratorio están autorizados para
 operar. No significa que una terapia específica esté aprobada para una condición específica;
 muchas siguen siendo de investigación, como se explica arriba.
 
@@ -185,5 +185,8 @@ como la respuesta.
 
 ## Cómo ayuda Kern Stem Care
 
-Verificamos proveedores, coordinamos viaje, hospedaje y citas, y te acompañamos hasta el
-seguimiento — un coordinador bilingüe desde la primera llamada hasta tu casa.
+Revisamos la licencia de la clínica y del laboratorio y la cédula del médico, y coordinamos tus citas y tu
+viaje — también el hospedaje y los traslados, si los quieres. Un coordinador bilingüe te acompaña desde la
+primera llamada y te ayuda a coordinar el seguimiento a distancia cuando ya estás en casa.
+
+[Obtén tu evaluación gratuita →](/es/cotizacion/)

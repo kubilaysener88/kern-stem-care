@@ -5,6 +5,7 @@ description: 'En EE.UU., las células madre cultivadas en laboratorio cuentan co
 lang: 'es'
 translationKey: 'stem-cell-fda-usa-vs-mexico'
 pubDate: 2026-12-07
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -125,9 +126,7 @@ artritis y dolor articular](/es/blog/terapia-con-celulas-madre-para-artritis-dol
 
 ### ¿Es legal que un estadounidense se haga una terapia con células madre en México?
 
-Sí. Recibir tratamiento de un proveedor con licencia gubernamental (COFEPRIS) en México es legal para
-un paciente que viaja. Lo que importa es que ese laboratorio, esa clínica y ese médico en particular
-tengan la licencia de lo que hacen.
+Sí. Recibir tratamiento en una clínica con licencia gubernamental (COFEPRIS) en México es legal para un paciente que viaja. Lo que importa es que esa clínica y ese laboratorio en particular tengan la licencia de lo que hacen, y el médico una *cédula profesional* vigente.
 
 ### ¿Es más barato en México porque las reglas son más laxas?
 

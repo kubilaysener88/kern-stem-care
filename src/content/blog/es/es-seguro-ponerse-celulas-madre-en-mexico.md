@@ -5,6 +5,7 @@ description: 'En 55 estudios con 2,696 pacientes por vía intravenosa, la fiebre
 lang: 'es'
 translationKey: 'stem-cell-therapy-mexico-safety'
 pubDate: 2026-10-27
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -109,7 +110,7 @@ Son propios de viajar para tratarse, y son los más fáciles de prever:
   coágulos en cualquier persona. Pregúntale al médico tratante cuánto esperar para volar después
   del procedimiento, y camina e hidrátate durante el trayecto.
 - **El seguimiento en casa.** Antes de irte, ten claro a quién contactar si tienes fiebre, una
-  inflamación que crece en vez de bajar, o un dolor que empeora después de 48 horas — y confirma
+  inflamación que crece en vez de bajar, o un dolor que sigue empeorando después de 48 a 72 horas — y confirma
   que alguien te va a contestar.
 - **Tus documentos.** Llévate un resumen por escrito de lo que recibiste: tipo de célula, dosis,
   número de lote y nombre del médico. Tu médico de cabecera lo va a necesitar.
@@ -123,8 +124,7 @@ Cómo es el viaje, día por día, está en
 
 ## Cómo lo resolvemos en Kern Stem Care
 
-Somos una agencia de coordinación. La atención la brindan médicos independientes con licencia
-gubernamental (COFEPRIS), con células preparadas por un laboratorio con licencia, y publicamos los
+Somos una agencia de coordinación. La atención la brindan médicos independientes en clínicas con licencia gubernamental (COFEPRIS), con células preparadas por un laboratorio con licencia, y publicamos los
 números para que los compruebes tú:
 
 - El laboratorio, NAO Biotechnology, opera con **Licencia Sanitaria No. 2414150080080416**, y cada

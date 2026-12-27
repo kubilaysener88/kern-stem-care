@@ -5,6 +5,7 @@ description: 'Why stem cell therapy quotes differ so widely between Cancún, Tij
 lang: 'en'
 translationKey: 'stem-cell-cost-destination-comparison'
 pubDate: 2026-09-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -15,12 +16,27 @@ draft: false
 
 ## Short answer
 
-Search around and you'll find wildly different numbers for **[stem cell therapy](/en/services/stem-cells/)**
-depending on whether the quote says Cancún, Tijuana, or a U.S. clinic. The gap isn't really about the city on
-the map — it comes down to four things: the lab's licensing and cell-sourcing standards, the treating
+For one knee, U.S. clinics that gave a quote averaged **$5,156 USD** in a study published in 2018. In our Cancún
+network, **[stem cell therapy](/en/services/stem-cells/)** costs **$2,300 USD** for one joint and $4,250 for two
+knees, elbows or shoulders. We found no comparable study for Tijuana, so any "average Tijuana price" you read
+deserves a second look at its source.
+
+The gap isn't really about the city on the map — it comes down to four things: the lab's licensing and cell-sourcing standards, the treating
 physician's experience, how complex the protocol is, and each country's regulatory environment, which shapes
 what can legally be offered at all. A lower number because a lab skipped one of those isn't a discount. See
 what we publish for our own Cancún network in [our full cost breakdown](/en/blog/how-much-does-stem-cell-therapy-cost-in-mexico/).
+
+## The prices side by side
+
+| Where | Price for one knee | Where the figure comes from |
+| --- | --- | --- |
+| United States | $5,156 USD on average | 65 centers that gave researchers a price, in a [study published in 2018](https://doi.org/10.1055/s-0037-1604443) |
+| Cancún, our network | $2,300 USD, with 56 million cells | Our published [price list](/en/pricing/) |
+| Tijuana | No reliable average that we could find | Ask each clinic for an itemized quote in writing |
+
+Two cautions. The U.S. figure is several years old, and those clinics may use other kinds or amounts of cells, so it is a
+reference and not a like-for-like comparison. And our figure leaves out flights, hotel, meals and transfers, which
+belong in your total: [stem cell therapy for knees: cost](/en/blog/stem-cell-therapy-for-knees-cost/) goes through them.
 
 ## Why U.S. pricing looks so different
 
@@ -40,7 +56,7 @@ preparation standards, the physician's experience, and how many sessions the pro
 clinic is located in tells you nothing on its own about whether it's properly licensed** — that has to be
 verified clinic by clinic, everywhere, including in Cancún. A 2022 literature review on international stem
 cell tourism singles out lack of independent verification — not any one destination — as the core risk factor
-for patients traveling for these therapies ([Lyons et al., 2022, *International Health*](https://pmc.ncbi.nlm.nih.gov/articles/PMC8890798/) — peer-reviewed, National Institutes of Health).
+for patients traveling for these therapies ([Lyons et al., 2022, *International Health*](https://pmc.ncbi.nlm.nih.gov/articles/PMC8890798/)).
 
 | What drives the price | Why it matters |
 | --- | --- |
@@ -65,7 +81,8 @@ riskier) product than a licensed one, no matter which city it's quoted from.
 ## Common questions
 
 ### Is stem cell therapy cheaper in Mexico than in the U.S.?
-Quotes are often lower, largely because the regulatory and facility-overhead structure is different for
+Quotes are often lower: $2,300 USD for one knee in our network, against an average of $5,156 at U.S. centers in a
+study published in 2018. That is largely because the regulatory and facility-overhead structure is different for
 therapies that are investigational in the U.S. But "cheaper" and "properly licensed" are two separate
 questions — verify the second one regardless of the number.
 
@@ -90,7 +107,10 @@ writing before you travel. If a provider can't produce those on request, that's 
 
 ## Further reading
 
-- [International stem cell tourism: a critical literature review and evidence-based recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC8890798/) — Lyons S, Salgaonkar S, Flaherty GT, *International Health*, 2022 — peer-reviewed, National Institutes of Health (NIH)
+- [The Stem-Cell Market for the Treatment of Knee Osteoarthritis: A Patient Perspective](https://doi.org/10.1055/s-0037-1604443) — Piuzzi et al., *The Journal of Knee Surgery*, 2018
+
+
+- [International stem cell tourism: a critical literature review and evidence-based recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC8890798/) — Lyons S, Salgaonkar S, Flaherty GT, *International Health*, 2022
 
 ## How Kern Stem Care helps
 

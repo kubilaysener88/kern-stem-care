@@ -5,6 +5,7 @@ description: 'Precio del tratamiento de células madre para la rodilla en Cancú
 lang: 'es'
 translationKey: 'stem-cell-knee-cost'
 pubDate: 2026-11-24
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -92,7 +93,8 @@ lote.
   más personas que respondieron con células de médula ósea que con cortisona, y diferencias entre hombres y mujeres. Es una pista para
   estudios futuros, todavía no una regla para elegir tratamiento.
 
-La cortisona cuesta menos y la puedes recibir cerca de casa. Si nunca la has probado, pregúntale a tu médico si
+La cortisona cuesta menos y la puedes recibir cerca de casa. Comparamos las cuatro opciones en
+[infiltración de rodilla: ¿cuál funciona?](/es/blog/infiltracion-de-rodilla-cortisona-acido-hialuronico-prp-celulas-madre/) Si nunca la has probado, pregúntale a tu médico si
 tiene sentido hacerlo antes de viajar. Y si la recibiste hace poco, dilo en tu evaluación: un ensayo de rodilla
 pidió 12 semanas sin ella, como explicamos en
 [quién es candidato](/es/blog/quien-es-candidato-para-celulas-madre/).
@@ -157,7 +159,7 @@ del día anterior a la aplicación. La evaluación es gratuita, y si no eres can
 
 ## Cómo te acompaña Kern Stem Care
 
-Enviamos tu historial y tus radiografías a médicos con licencia gubernamental (COFEPRIS) de
+Enviamos tu historial y tus radiografías a los médicos de las clínicas con licencia gubernamental (COFEPRIS) de
 [nuestra red de aliados](/es/about/#nuestra-red). Ellos te dicen si una inyección es una opción razonable para
 tu rodilla, si conviene tratar una o las dos, o si es mejor empezar por otro tratamiento en tu país, antes de
 que reserves nada. Si tiene sentido, coordinamos la clínica, el laboratorio y el viaje a Cancún, con cada

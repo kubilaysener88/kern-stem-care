@@ -5,6 +5,7 @@ description: 'Las revisiones hasta 2025 no hallaron ensayos aleatorizados con c�
 lang: 'es'
 translationKey: 'stem-cell-hip'
 pubDate: 2026-11-23
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -142,11 +143,10 @@ Health Canada y se consideran de investigación.
 
 ## Cómo te acompaña Kern Stem Care
 
-Enviamos tu historial y tus radiografías a médicos con licencia gubernamental (COFEPRIS) de
+Enviamos tu historial y tus radiografías a los médicos de las clínicas con licencia gubernamental (COFEPRIS) de
 [nuestra red de aliados](/es/about/#nuestra-red). Ellos te dicen de dónde viene tu dolor, en qué grado
 está tu cadera y si una inyección es una opción razonable para ella, o si conviene que primero te vea un
 cirujano en tu país, antes de que reserves nada. Si la inyección tiene sentido, coordinamos la clínica,
-el laboratorio, el viaje a Cancún y el seguimiento cuando vuelves a casa, con cada costo por escrito
-desde el principio.
+el laboratorio y el viaje a Cancún, con cada costo por escrito desde el principio. Cuando vuelves a casa, te ayudamos a coordinar el seguimiento a distancia con el médico.
 
 [Obtén tu evaluación gratuita →](/es/cotizacion/)

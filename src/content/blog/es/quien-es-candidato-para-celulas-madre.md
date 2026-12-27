@@ -5,6 +5,7 @@ description: 'Eres candidato si un médico revisa tu historial y descarta lo que
 lang: 'es'
 translationKey: 'stem-cell-therapy-candidate'
 pubDate: 2026-11-16
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -59,7 +60,7 @@ intravenosa a adultos mayores con fragilidad. Coinciden en casi todo lo importan
 | **Problemas de coagulación** | INR mayor a 1.5 excluido en ambos. CRATUS hacía una excepción si se debía a un anticoagulante como la warfarina | Más riesgo de sangrado; si tomas anticoagulantes, el médico tiene que saberlo |
 | **Enfermedad grave del corazón, hígado o riñón** | Excluida en ambos | El cuerpo tiene menos margen para tolerar cualquier reacción |
 | **VIH, hepatitis B o C** | Excluidos en ambos | Los ensayos lo comprobaban con análisis de sangre antes de tratar |
-| **Infiltración reciente de cortisona en la articulación** | El ensayo de rodilla pidió 12 semanas sin ella | Puede confundir el resultado: no sabrías qué te ayudó |
+| **[Infiltración](/es/blog/infiltracion-de-rodilla-cortisona-acido-hialuronico-prp-celulas-madre/) reciente de cortisona en la articulación** | El ensayo de rodilla pidió 12 semanas sin ella | Puede confundir el resultado: no sabrías qué te ayudó |
 
 Dos matices. Primero, un ensayo excluye a algunas personas para proteger su salud y a otras sólo para que
 el resultado sea limpio: el de rodilla también excluyó la artritis reumatoide y la gota, porque estudiaba
@@ -128,9 +129,7 @@ médico a tu doctor de cabecera.
 
 ## Cómo te acompaña Kern Stem Care
 
-Llevamos tu historial y tus estudios a un médico con licencia gubernamental (COFEPRIS) de nuestra red,
-que te dice con claridad si eres candidato y para qué, antes de que reserves nada. Si lo eres,
-coordinamos la clínica, el laboratorio, el viaje a Cancún y el seguimiento al volver a casa, con cada
-costo por escrito desde el principio.
+Llevamos tu historial y tus estudios a un médico de una clínica con licencia gubernamental (COFEPRIS) de nuestra red, que te dice con claridad si eres candidato y para qué, antes de que reserves nada. Si lo eres,
+coordinamos la clínica, el laboratorio y el viaje a Cancún, con cada costo por escrito desde el principio. Cuando vuelves a casa, te ayudamos a coordinar el seguimiento a distancia con el médico.
 
 [Obtén tu evaluación gratuita →](/es/cotizacion/)

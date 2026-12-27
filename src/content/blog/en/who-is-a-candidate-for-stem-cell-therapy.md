@@ -5,6 +5,7 @@ description: 'You are a candidate if a physician reviews your history and rules 
 lang: 'en'
 translationKey: 'stem-cell-therapy-candidate'
 pubDate: 2026-11-16
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -58,7 +59,7 @@ frailty. They agree on almost everything that matters.
 | **Clotting problems** | INR above 1.5 excluded in both. CRATUS made an exception when it was caused by a blood thinner such as warfarin | Higher bleeding risk; if you take blood thinners, the physician has to know |
 | **Serious heart, liver or kidney disease** | Excluded in both | The body has less margin to cope with any reaction |
 | **HIV, hepatitis B or C** | Excluded in both | The trials checked for it with blood tests before treating |
-| **Recent cortisone shot in the joint** | The knee trial required 12 weeks without one | It muddies the result: you would not know what helped |
+| **Recent [cortisone shot](/en/blog/knee-injections-cortisone-gel-prp-stem-cells/) in the joint** | The knee trial required 12 weeks without one | It muddies the result: you would not know what helped |
 
 Two caveats. First, a trial excludes some people to protect their health and others only to keep the
 result clean: the knee trial also excluded rheumatoid arthritis and gout, because it studied
@@ -85,8 +86,7 @@ your haematologist. We explain the difference in
 1. **You tell us about your case.** A bilingual coordinator replies within 24 hours, Monday to Saturday.
 2. **You gather your history and the lab studies** we ask for, plus any X-ray or MRI you already have.
 3. **The treating physician sees you by video consultation**, before you buy a ticket. It is the
-   physician who would actually treat you, from [our partner network](/en/about/#our-network) of
-   government-licensed (COFEPRIS) providers.
+   physician who would actually treat you, from the government-licensed (COFEPRIS) clinics in [our partner network](/en/about/#our-network).
 4. **The answer can be no.** If you are not a candidate, it ends there and has cost you nothing. You receive
    an itemized written quote, and pay nothing until a physician confirms you are a candidate.
 
@@ -127,9 +127,8 @@ own doctor.
 
 ## How Kern Stem Care helps
 
-We take your history and test results to a government-licensed (COFEPRIS) physician in our network, who
+We take your history and test results to a physician at a government-licensed (COFEPRIS) clinic in our network, who
 tells you plainly whether you are a candidate, and for what, before you book anything. If you are, we
-coordinate the clinic, the laboratory, the trip to Cancún and the follow-up once you are home, with every
-cost in writing from the start.
+coordinate the clinic, the laboratory and the trip to Cancún, with every cost in writing from the start. Once you are home, we help you arrange remote check-ins with the physician.
 
 [Get your free evaluation →](/en/estimate/)

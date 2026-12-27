@@ -5,6 +5,7 @@ description: 'Stem cell therapy for knees costs $2,300 USD for one knee and $4,2
 lang: 'en'
 translationKey: 'stem-cell-knee-cost'
 pubDate: 2026-11-24
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -92,7 +93,8 @@ certificate.
   with bone-marrow cells than with cortisone, and differences between men and women. It is a lead for future studies, not yet a rule for
   choosing a treatment.
 
-A cortisone shot costs less, and you can have it near home. If you have never tried one, ask your doctor
+A cortisone shot costs less, and you can have it near home. We compare all four options in
+[knee injections: cortisone, gel, PRP or stem cells](/en/blog/knee-injections-cortisone-gel-prp-stem-cells/). If you have never tried one, ask your doctor
 whether it makes sense before you travel. And if you had one recently, say so at your evaluation: one knee
 trial required 12 weeks without it, as we explain in
 [who is a candidate](/en/blog/who-is-a-candidate-for-stem-cell-therapy/).
@@ -157,7 +159,7 @@ ends there.
 
 ## How Kern Stem Care helps
 
-We send your history and X-rays to government-licensed (COFEPRIS) physicians in
+We send your history and X-rays to physicians at the government-licensed (COFEPRIS) clinics in
 [our partner network](/en/about/#our-network). They tell you whether an injection is a reasonable option for
 your knee, whether to treat one or both, or whether to start with a different treatment at home, before you
 book anything. If it makes sense, we coordinate the clinic, the laboratory and the trip to Cancún, with every

@@ -5,7 +5,7 @@ description: 'Stem cells are living cells; exosomes are the signals they release
 lang: 'en'
 translationKey: 'stem-cells-vs-exosomes'
 pubDate: 2026-06-18
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -97,7 +97,7 @@ different stages of study.
 
 ## Further reading
 
-- [Comparing the Therapeutic Potential of Stem Cells and Their Secretory Products in Regenerative Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC8378970/) — peer-reviewed, National Institutes of Health (NIH)
+- [Comparing the Therapeutic Potential of Stem Cells and Their Secretory Products in Regenerative Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC8378970/) — Foo et al., *Stem Cells International*, 2021
 
 ## How Kern Stem Care helps
 

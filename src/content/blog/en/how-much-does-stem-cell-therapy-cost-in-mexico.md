@@ -1,11 +1,11 @@
 ---
 title: 'How much does stem cell therapy cost in Mexico?'
 metaTitle: 'Stem Cell Therapy Cost in Mexico: Price List'
-description: 'Stem cell therapy in Mexico costs $850 to $7,500 USD, and $2,300 for one knee. The price of each treatment, what it includes and why quotes differ.'
+description: 'Stem cell therapy in Cancún, Mexico costs $2,300 USD for one knee, $4,250 for two, and up to $7,500 by IV. What each price includes and why quotes differ.'
 lang: 'en'
 translationKey: 'stem-cell-therapy-cost'
 pubDate: 2026-06-10
-updatedDate: 2026-10-25
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -16,11 +16,12 @@ draft: false
 
 ## Short answer
 
-Stem cell therapy in Mexico costs **between $850 and $7,500 USD** for what Kern Stem Care
+Stem cell therapy in Mexico costs **between $2,300 and $7,500 USD** for what Kern Stem Care
 coordinates in Cancún, depending on the application. Stem cell injections into one joint —
-knee, elbow, shoulder or hip — cost **$2,300 USD**, with 56 million cells; two joints cost
-$4,250. Intravenous treatment for anti-aging or overall wellness runs $2,300 to $7,500,
-scaled to your body weight.
+knee, elbow, shoulder or hip — cost **$2,300 USD**, with 56 million cells; two knees, elbows or
+shoulders cost $4,250. Intravenous treatment for anti-aging or overall wellness runs $2,300 to $7,500,
+scaled to your body weight. The other therapies we coordinate — fibroblasts, exosomes and the
+placenta implant — start at $850.
 
 Across the market there is no single price: the cost of **[stem cell therapy](/en/services/stem-cells/)**
 depends on the cell type and dose, the number of sessions, the condition being addressed, and
@@ -67,10 +68,10 @@ at your medical evaluation, by the treating physician — not by us, and not bef
 - Flights and meals — neither is included. We help you pick timings and routes, and we can book the flights for you if you ask; the fare is still yours
 - Your hotel. Book wherever you like — or, if you prefer, we find you a trusted, economical option close to the clinic and you pay it directly
 - Airport transfers to and from your hotel: optional, an add-on at its own cost, with our own drivers
-- Any follow-up care once you return home
+- Medical follow-up care once you return home. We help you arrange remote check-ins with the physician, but care at home is not in the price
 - Any additional applications your physician may recommend later, which are quoted separately
 
-Both are optional, and plenty of patients would rather arrange them themselves — particularly
+Letting us arrange the hotel and the transfers is optional, and plenty of patients would rather do it themselves — particularly
 those who already know Cancún or travel often. That is entirely fine, and it changes neither
 your treatment nor your price.
 
@@ -101,8 +102,8 @@ who you pay.
 
 What we check before a clinic or laboratory enters the network: that both hold current
 government (COFEPRIS) licences, that the treating physician's *cédula profesional* is valid,
-and that the laboratory issues a Certificate of Analysis for the batch — documenting tissue
-source, cell count, viability, and sterility testing.
+and that the laboratory issues a signed Certificate of Quality for the batch — with sterility,
+infectious-disease testing, and the viability and identity of the cells.
 
 ## Common questions
 

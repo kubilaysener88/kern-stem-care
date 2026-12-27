@@ -5,6 +5,7 @@ description: 'Las células madre mesenquimales son células adultas de cordón, 
 lang: 'es'
 translationKey: 'mesenchymal-stem-cells-explained'
 pubDate: 2026-12-04
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -178,8 +179,7 @@ $7,500 por la aplicación por vena, según el peso.
 
 ## Que un médico revise tu caso
 
-Envíanos tu historial y tus estudios. Médicos de nuestra red de aliados con licencia gubernamental
-(COFEPRIS) te dicen si las células mesenquimales tienen sentido para ti, cuántas recibirías y por qué
+Envíanos tu historial y tus estudios. Los médicos de las clínicas con licencia gubernamental (COFEPRIS) de nuestra red te dicen si las células mesenquimales tienen sentido para ti, cuántas recibirías y por qué
 vía. Nosotros coordinamos la clínica, el laboratorio, el viaje y el acompañamiento en Cancún.
 
 [Obtén tu evaluación gratuita →](/es/cotizacion/)

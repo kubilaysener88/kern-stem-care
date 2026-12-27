@@ -5,7 +5,7 @@ description: 'What the real risks and side effects of stem cell therapy are, why
 lang: 'en'
 translationKey: 'stem-cell-therapy-safety'
 pubDate: 2026-09-03
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -54,7 +54,7 @@ Want the long version, with the official registries and what each document shoul
 
 ## How Kern Stem Care reduces this risk for you
 
-We're a coordination agency, not a clinic — we don't perform treatments ourselves. What we do is the vetting: we only work with independent, government-licensed (COFEPRIS) physicians and laboratories, and your treatment plan is confirmed by the treating physician during a video evaluation before you travel — not decided by us or by a form.
+We're a coordination agency, not a clinic — we don't perform treatments ourselves. What we do is the vetting: we only work with independent, government-licensed (COFEPRIS) clinics and laboratories, and with physicians whose *cédula profesional* (professional licence) you can look up, and your treatment plan is confirmed by the treating physician during a video evaluation before you travel — not decided by us or by a form.
 
 Concretely, we answer the four questions in the table above about our own network, in public,
 before asking you to trust anyone:
@@ -80,7 +80,7 @@ who will not put the equivalent in writing is the one to be careful with.
 ## Frequently asked questions
 
 ### Is it normal to feel sore after treatment?
-Mild soreness, swelling, or bruising at the injection site is common and usually resolves within a few days. Significant pain, fever, or swelling that gets worse — not better — after 48 hours isn't typical and should be reported to your physician right away.
+Mild soreness, swelling, or bruising at the injection site is common and usually resolves within a few days. Pain or swelling that is still getting worse — not better — after 48 to 72 hours isn't typical: call your physician that same day. Fever or chills, a hot, very swollen joint, or a joint you can't move or put weight on need urgent medical care. The full list is in [is pain worse before it gets better?](/en/blog/pain-worse-before-better-stem-cell-therapy/)
 
 ### Can I ask to see the cell Certificate of Analysis before treatment?
 Yes, and you should. A legitimate laboratory will have no problem showing you documentation of the cell source, count, viability, and sterility testing before your procedure.

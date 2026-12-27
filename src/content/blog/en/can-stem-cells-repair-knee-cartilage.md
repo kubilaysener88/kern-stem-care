@@ -5,6 +5,7 @@ description: 'Stem cell injections may ease knee pain, but rebuilding cartilage 
 lang: 'en'
 translationKey: 'stem-cell-knee-cartilage-repair'
 pubDate: 2026-10-22
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -134,10 +135,9 @@ focal defects and it does not use stem cells.
 
 ## How Kern Stem Care helps
 
-We send your history and imaging to government-licensed (COFEPRIS) physicians in
+We send your history and imaging to physicians at the government-licensed (COFEPRIS) clinics in
 [our partner network](/en/about/#our-network). They tell you which kind of cartilage problem you have
 and whether an injection is a reasonable option for it, before you book anything. If it is, we
-coordinate the clinic, the laboratory, the trip to Cancún and your follow-up at home, with every cost in
-writing first.
+coordinate the clinic, the laboratory and the trip to Cancún, with every cost in writing first. Once you are home, we help you arrange remote check-ins with the physician.
 
 [Get your free evaluation →](/en/estimate/)

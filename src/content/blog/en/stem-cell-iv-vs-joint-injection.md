@@ -5,6 +5,7 @@ description: 'IV infusion or an injection into the joint? How each route works, 
 lang: 'en'
 translationKey: 'stem-cell-iv-vs-joint-injection'
 pubDate: 2026-09-29
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -135,7 +136,7 @@ you decide.
 
 ## How Kern Stem Care helps
 
-We send your history and imaging to government-licensed (COFEPRIS) physicians in our partner network, who
+We send your history and imaging to physicians at the government-licensed (COFEPRIS) clinics in our partner network, who
 tell you which route fits what you want treated — and why. Then we coordinate the clinic, the laboratory,
 the travel and the follow-up in Cancún, so you arrive knowing exactly how many cells you will receive and
 where they are going.

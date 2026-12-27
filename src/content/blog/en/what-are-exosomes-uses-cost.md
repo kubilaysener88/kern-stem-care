@@ -5,6 +5,7 @@ description: 'Exosomes are tiny vesicles that cells release to signal each other
 lang: 'en'
 translationKey: 'exosomes-what-uses-cost'
 pubDate: 2026-12-27
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -130,8 +131,7 @@ count and applied by a professional after a physician has reviewed your case. Th
 
 ## Have a physician review your case
 
-Tell us what you want to address. Physicians in our network of government-licensed (COFEPRIS) partners
-tell you whether exosomes make sense for you, which preparation it would be and what it would cost, in
+Tell us what you want to address. Physicians at the government-licensed (COFEPRIS) clinics in our network tell you whether exosomes make sense for you, which preparation it would be and what it would cost, in
 writing. We coordinate the clinic, the trip and your support in Cancún.
 
 [Get your free evaluation →](/en/estimate/)

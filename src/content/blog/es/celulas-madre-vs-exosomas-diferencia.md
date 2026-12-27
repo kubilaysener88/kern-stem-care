@@ -5,7 +5,7 @@ description: 'Las células madre son células vivas; los exosomas, las señales 
 lang: 'es'
 translationKey: 'stem-cells-vs-exosomes'
 pubDate: 2026-06-18
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -100,7 +100,7 @@ desarrollo. Están en etapas distintas de estudio.
 
 ## Para saber más
 
-- [Comparing the Therapeutic Potential of Stem Cells and Their Secretory Products in Regenerative Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC8378970/) — revisado por pares, Institutos Nacionales de Salud de EE. UU. (NIH, en inglés)
+- [Comparing the Therapeutic Potential of Stem Cells and Their Secretory Products in Regenerative Medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC8378970/) — Foo y col., *Stem Cells International*, 2021 (en inglés)
 
 ## Cómo ayuda Kern Stem Care
 

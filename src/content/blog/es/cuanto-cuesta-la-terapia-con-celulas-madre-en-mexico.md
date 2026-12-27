@@ -1,11 +1,11 @@
 ---
 title: '¿Cuánto cuesta un tratamiento de células madre en México?'
 metaTitle: 'Cuánto cuesta un tratamiento de células madre'
-description: 'Precio del tratamiento con células madre en México: de $850 a $7,500 USD, y $2,300 por una rodilla. Qué incluye cada precio, qué no y por qué varía.'
+description: 'Precio de las células madre en Cancún, México: $2,300 USD por una rodilla, $4,250 por dos y hasta $7,500 por vena. Qué incluye cada precio y por qué varía.'
 lang: 'es'
 translationKey: 'stem-cell-therapy-cost'
 pubDate: 2026-06-10
-updatedDate: 2026-10-25
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -16,11 +16,12 @@ draft: false
 
 ## Respuesta corta
 
-Un tratamiento de células madre en México cuesta **entre $850 y $7,500 USD** en lo que
+Un tratamiento de células madre en México cuesta **entre $2,300 y $7,500 USD** en lo que
 Kern Stem Care coordina en Cancún, según la aplicación. Las inyecciones de células madre en
 una articulación —rodilla, codo, hombro o cadera— cuestan **$2,300 USD**, con 56 millones de
-células; en dos articulaciones, $4,250. El tratamiento intravenoso de antienvejecimiento o
-bienestar general va de $2,300 a $7,500, según tu peso.
+células; en dos rodillas, codos u hombros, $4,250. El tratamiento intravenoso de antienvejecimiento o
+bienestar general va de $2,300 a $7,500, según tu peso. Las otras terapias que coordinamos
+—fibroblastos, exosomas e implante de placenta— empiezan en $850.
 
 En el mercado no hay un precio único: el costo de la **[terapia con células madre](/es/services/stem-cells/)**
 depende del tipo de célula y la dosis, el número de sesiones, la condición a tratar, y la
@@ -68,10 +69,10 @@ antes de verte.
 - Los vuelos y las comidas — no incluimos ninguno de los dos. Te ayudamos a elegir horarios y rutas, y podemos reservarte los vuelos si nos lo pides; el costo del boleto sigue siendo tuyo
 - El hotel. Lo reservas donde tú quieras — y si prefieres, te conseguimos una opción de confianza y económica cerca de la clínica, que pagas directamente
 - El traslado del aeropuerto al hotel y de regreso, opcional, como servicio adicional con su costo aparte y con nuestros propios choferes
-- Cualquier seguimiento una vez que regresas a casa
+- La atención médica de seguimiento cuando regresas a casa. Te ayudamos a coordinar el seguimiento a distancia con el médico, pero la atención allá no está en el precio
 - Las aplicaciones adicionales que tu médico llegue a recomendar después, que se cotizan aparte
 
-Los dos son opcionales, y muchos pacientes prefieren organizarlos por su cuenta — sobre todo
+Que nosotros organicemos el hotel y los traslados es opcional, y muchos pacientes prefieren hacerlo por su cuenta — sobre todo
 quienes ya conocen Cancún o viajan seguido. Eso está perfectamente bien y no cambia en nada tu
 tratamiento ni tu precio.
 
@@ -102,8 +103,8 @@ escrito.
 
 Lo que verificamos antes de que una clínica o un laboratorio entre a la red: que ambos
 tengan vigente su licencia gubernamental (COFEPRIS), que la *cédula profesional* del médico
-tratante sea válida, y que el laboratorio emita un Certificado de Análisis del lote — con el
-origen del tejido, el conteo celular, la viabilidad y las pruebas de esterilidad.
+tratante sea válida, y que el laboratorio emita un Certificado de Calidad firmado del lote — con esterilidad,
+pruebas de enfermedades infecciosas, y la viabilidad e identidad de las células.
 
 ## Preguntas frecuentes
 

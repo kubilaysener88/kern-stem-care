@@ -5,6 +5,7 @@ description: 'What the studies actually measured about how long stem cell therap
 lang: 'en'
 translationKey: 'stem-cell-therapy-duration-repeat'
 pubDate: 2026-10-21
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -118,10 +119,8 @@ Patient accounts usually put it somewhere between the first few weeks and six mo
 
 ## How Kern Stem Care helps
 
-We send your history and imaging to government-licensed (COFEPRIS) physicians in our
+We send your history and imaging to physicians at the government-licensed (COFEPRIS) clinics in our
 [partner network](/en/about/#our-network). They tell you what is realistic for your joint, including
-whether a second session might ever be part of the plan. Then we coordinate the clinic, the laboratory,
-the trip to Cancún and the follow-up once you are home, with every cost in writing before you book a
-flight.
+whether a second session might ever be part of the plan. Then we coordinate the clinic, the laboratory and the trip to Cancún, with every cost in writing before you book a flight. Once you are home, we help you arrange remote check-ins with the physician.
 
 [Get your free evaluation →](/en/estimate/)

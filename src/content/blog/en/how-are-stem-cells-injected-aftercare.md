@@ -5,6 +5,7 @@ description: 'Stem cells are given by joint injection or IV drip in a 30- to 90-
 lang: 'en'
 translationKey: 'how-stem-cells-are-applied-aftercare'
 pubDate: 2026-11-29
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -128,12 +129,16 @@ decide. Ask, too, which pain reliever you can take if the soreness of the first 
 
 ### When to call the physician
 
-Call the treating physician, or your coordinator to put you through, if you notice:
+Call the treating physician the same day, or your coordinator to put you through, if you notice:
 
-- Pain that keeps **getting worse** after about two weeks instead of easing
+- Pain or swelling still **getting worse** after 48 to 72 hours, instead of leveling off or easing
 - Redness or warmth that **spreads** beyond the injection site
-- **Fever with chills**, or feeling generally unwell, after a joint injection
 - Severe pain that does not ease with rest
+
+**Get urgent medical care, wherever you are,** if after a joint injection you have fever or chills, a hot and
+very swollen joint, sudden severe pain, or a joint you cannot move or put weight on. They can be signs of an
+infection inside the joint: it is rare, but it needs treatment right away. We go through the difference in
+[is pain worse before it gets better?](/en/blog/pain-worse-before-better-stem-cell-therapy/)
 
 ## Going home
 
@@ -141,7 +146,7 @@ Most patients plan three days: arrive on the first, have the procedure on the se
 third. The day-by-day plan is in
 [what to expect on a medical trip to Cancún](/en/blog/what-to-expect-medical-travel-cancun/). If there is
 anything specific to watch for on the flight, the physician tells you before you leave the clinic, along
-with the rest of your instructions. After that, we stay in touch with you for follow-up.
+with the rest of your instructions. Once you are home, your coordinator stays reachable and helps you arrange remote check-ins with the physician; medical care at home is not part of the quote.
 
 ## FAQ
 
@@ -182,10 +187,10 @@ having someone with you for the ride back to the hotel makes it all easier.
 
 ## How Kern Stem Care helps
 
-We send your history and test results to government-licensed (COFEPRIS) physicians in
+We send your history and test results to physicians at the government-licensed (COFEPRIS) clinics in
 [our partner network](/en/about/#our-network), who tell you before you travel which route fits your case
 and what aftercare you will need. The procedure itself is performed directly by the treating physician at a
-licensed clinic; we coordinate the clinic, the laboratory, the trip and the follow-up, so you arrive knowing
+licensed clinic; we coordinate the clinic, the laboratory, the trip and your support in Cancún, so you arrive knowing
 what happens at every step.
 
 [Get your free evaluation →](/en/estimate/)

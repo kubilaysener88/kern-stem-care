@@ -5,7 +5,7 @@ description: 'Qué reportan los pacientes sobre su recuperación tras la terapia
 lang: 'es'
 translationKey: 'stem-cell-therapy-results-timeline'
 pubDate: 2026-09-03
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -60,7 +60,7 @@ No de forma confiable. Lo que importa más es si la clínica y el laboratorio ti
 
 ## Para saber más
 
-- [From Vial to Vein: Crucial Gaps in Mesenchymal Stromal Cell Clinical Trial Reporting](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9043315/) — revisado por pares, Institutos Nacionales de Salud de EE. UU. (NIH, en inglés)
+- [From Vial to Vein: Crucial Gaps in Mesenchymal Stromal Cell Clinical Trial Reporting](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9043315/) — Wiese y col., *Frontiers in Cell and Developmental Biology*, 2022 (en inglés)
 
 ## Habla con un coordinador sobre qué es realista para tu caso
 

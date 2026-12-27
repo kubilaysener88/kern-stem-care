@@ -52,7 +52,7 @@ const siblings = (await getCollection('blog', (p) => p.data.lang === lang && !p.
 const site = Astro.site?.href.replace(/\/$/, '') ?? 'https://kernstemcare.com';
 const slug = post.id.replace(/^[a-z]{2}\//, '');
 const url = `${site}/${lang}/blog/${slug}`;
-const fmtDate = (d: Date) => new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric' }).format(d);
+const fmtDate = (d: Date) => new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(d);
 
 // Only emit the reviewer node when the post's byline actually names this
 // reviewer's licence — otherwise editing the frontmatter to a different person
@@ -282,7 +282,8 @@ const articleSchema = {
     .post-body :global(th),
     .post-body :global(td) {
       padding: 8px 9px;
-      overflow-wrap: anywhere;
+      hyphens: auto;
+      overflow-wrap: break-word;
     }
   }
   .post-body :global(blockquote) {

@@ -5,6 +5,7 @@ description: '¿Suero intravenoso o inyección en la articulación? A dónde lle
 lang: 'es'
 translationKey: 'stem-cell-iv-vs-joint-injection'
 pubDate: 2026-09-29
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -142,7 +143,7 @@ dice con claridad antes de que decidas.
 
 ## Cómo ayuda Kern Stem Care
 
-Enviamos tu historial y tus estudios a médicos con licencia gubernamental (COFEPRIS) de nuestra red de
+Enviamos tu historial y tus estudios a los médicos de las clínicas con licencia gubernamental (COFEPRIS) de nuestra red de
 aliados, que te dicen qué vía corresponde a lo que quieres tratar — y por qué. Después coordinamos la
 clínica, el laboratorio, el viaje y el seguimiento en Cancún, para que llegues sabiendo exactamente
 cuántas células vas a recibir y a dónde van.

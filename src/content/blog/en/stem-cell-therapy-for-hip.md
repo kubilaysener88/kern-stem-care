@@ -5,6 +5,7 @@ description: 'Reviews up to 2025 found no randomised trial of stem cells in the 
 lang: 'en'
 translationKey: 'stem-cell-hip'
 pubDate: 2026-11-23
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -140,11 +141,10 @@ investigational.
 
 ## How Kern Stem Care helps
 
-We send your history and X-rays to government-licensed (COFEPRIS) physicians in
+We send your history and X-rays to physicians at the government-licensed (COFEPRIS) clinics in
 [our partner network](/en/about/#our-network). They tell you where your pain is coming from, what stage
 your hip is at and whether an injection is a reasonable option for it — or whether you should see a
 surgeon at home first — before you book anything. If the injection makes sense, we coordinate the
-clinic, the laboratory, the trip to Cancún and the follow-up once you are home, with every cost in writing
-from the start.
+clinic, the laboratory and the trip to Cancún, with every cost in writing from the start. Once you are home, we help you arrange remote check-ins with the physician.
 
 [Get your free evaluation →](/en/estimate/)

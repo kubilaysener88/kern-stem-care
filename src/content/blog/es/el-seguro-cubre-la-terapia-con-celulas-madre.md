@@ -5,6 +5,7 @@ description: 'Por qué las aseguradoras rechazan la terapia regenerativa con cé
 lang: 'es'
 translationKey: 'stem-cell-insurance-payment'
 pubDate: 2026-10-25
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -126,10 +127,15 @@ y nuestra comparación entre [Cancún, Tijuana y EE.UU.](/es/blog/costo-terapia-
 
 ### ¿Blue Cross Blue Shield cubre la terapia con células madre?
 Para usos ortopédicos, como inyecciones en rodilla o espalda, por regla general no. Blue Cross Blue
-Shield es un grupo de compañías separadas, cada una con sus pólizas, pero la del programa para
-empleados federales y las de varios planes estatales clasifican la terapia con células madre
-mesenquimales como de investigación para aplicaciones ortopédicas. Revisa la política médica de tu
-plan o llama al número de tu tarjeta.
+Shield es un grupo de compañías separadas, cada una con sus pólizas, pero la de 2026 del programa para empleados federales clasifica la terapia con células madre mesenquimales
+como de investigación para todas las aplicaciones ortopédicas, y aclara que lo que es de investigación no se
+cubre. Revisa la política médica de tu plan o llama al número de tu tarjeta.
+
+### ¿Anthem cubre la terapia con células madre?
+Para las articulaciones, no. Su política, revisada en mayo de 2026, clasifica la terapia con células madre como de
+investigación y no necesaria médicamente en condiciones ortopédicas, autoinmunes, inflamatorias y
+degenerativas. El mismo documento pone ahí las inyecciones de plasma rico en plaquetas (PRP). Los trasplantes
+para enfermedades de la sangre van por otras políticas.
 
 ### ¿Mi seguro cubre las células madre para la rodilla?
 En general, no. La rodilla es el uso más estudiado, pero la evidencia todavía no alcanza lo que las
@@ -156,14 +162,15 @@ ya tienes la cotización por escrito.
 - [Publication 502, Medical and Dental Expenses](https://www.irs.gov/publications/p502) — Internal Revenue Service (en inglés)
 - [La cobertura de Medicare fuera de los Estados Unidos](https://www.medicare.gov/publications/11037-s-medicare-coverage-outside-the-united-states.pdf) — Medicare.gov
 - [Stem Cell Transplantation (NCD 110.23)](https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=366) — Centers for Medicare & Medicaid Services (en inglés)
-- [Orthopedic Applications of Stem Cell Therapy (póliza 8.01.52)](https://www.fepblue.org/-/media/PDFs/Medical-Policies/2024/March/Mar-2024-Medical-Policies/Remove---Replace/80152-Orthopedic-Applications-of.pdf) — Blue Cross Blue Shield Federal Employee Program (en inglés)
+- [Orthopedic Applications of Stem Cell Therapy (póliza 8.01.52)](https://www.fepblue.org/-/media/PDFs/Medical-Policies/2026/January/Medical-Policies/Remove-and-Replace/80152-Orthopedic-Applications-of-Stem-Cell.pdf) — Blue Cross Blue Shield Federal Employee Program, vigente desde enero de 2026 (en inglés)
+- [Therapeutic Use of Stem Cells, Blood and Bone Marrow Products (TRANS.00035)](https://www.anthem.com/medpolicies/abc/active/mp_pw_b094276.html) — Anthem, revisada en mayo de 2026 (en inglés)
 - [Out-of-country OHIP covered services](https://www.ontario.ca/page/out-country-ohip-covered-services-physicians) — Gobierno de Ontario (en inglés)
 - [Travelling outside Canada to receive medical care](https://travel.gc.ca/travelling/health-safety/medical-care-outside-canada) — Gobierno de Canadá (en inglés)
 - [Lines 33099 and 33199: eligible medical expenses](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html) — Agencia Tributaria de Canadá (en inglés)
 
 ## Cómo te acompaña Kern Stem Care
 
-Enviamos tu historial a médicos con licencia gubernamental (COFEPRIS) de
+Enviamos tu historial a los médicos de las clínicas con licencia gubernamental (COFEPRIS) de
 [nuestra red de aliados](/es/about/#nuestra-red), y ellos te dicen si el tratamiento tiene sentido para
 tu caso antes de que gastes nada. Después coordinamos la clínica, el laboratorio y el
 [viaje a Cancún](/es/blog/que-esperar-viaje-turismo-medico-cancun/), con cada costo por escrito y una

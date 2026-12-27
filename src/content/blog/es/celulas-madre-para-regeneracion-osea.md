@@ -5,6 +5,7 @@ description: 'Qué dice la investigación sobre células madre en hueso — frac
 lang: 'es'
 translationKey: 'stem-cell-therapy-bone-regeneration'
 pubDate: 2026-09-28
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -117,9 +118,9 @@ para saber qué significa en la práctica.
 
 ## Cómo te acompaña Kern Stem Care
 
-Enviamos tus estudios de imagen y tu historial a médicos con licencia gubernamental (COFEPRIS) de nuestra red
+Enviamos tus estudios de imagen y tu historial a los médicos de las clínicas con licencia gubernamental (COFEPRIS) de nuestra red
 aliada, que te dicen si tu caso es candidato razonable y qué enfoque respalda la evidencia. Si lo es,
-coordinamos la clínica, el laboratorio, el viaje y el seguimiento — para que llegues sabiendo exactamente qué
+coordinamos la clínica, el laboratorio, el viaje y el acompañamiento en Cancún — para que llegues sabiendo exactamente qué
 se va a hacer y por qué.
 
 [Obtén tu evaluación gratuita →](/es/cotizacion/)

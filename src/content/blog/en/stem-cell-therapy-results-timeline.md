@@ -5,7 +5,7 @@ description: 'What patients actually report about their recovery timeline after 
 lang: 'en'
 translationKey: 'stem-cell-therapy-results-timeline'
 pubDate: 2026-09-03
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -60,7 +60,7 @@ Not reliably. What matters more is whether the clinic and lab are government-lic
 
 ## Further reading
 
-- [From Vial to Vein: Crucial Gaps in Mesenchymal Stromal Cell Clinical Trial Reporting](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9043315/) — peer-reviewed, National Institutes of Health (NIH)
+- [From Vial to Vein: Crucial Gaps in Mesenchymal Stromal Cell Clinical Trial Reporting](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9043315/) — Wiese et al., *Frontiers in Cell and Developmental Biology*, 2022
 
 ## Talk to a coordinator about what's realistic for your case
 

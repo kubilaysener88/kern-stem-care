@@ -5,7 +5,7 @@ description: 'Qué es la terapia con exosomas para la piel, qué dice la investi
 lang: 'es'
 translationKey: 'exosome-therapy-skin'
 pubDate: 2026-09-15
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -83,8 +83,8 @@ libre de células, con un mecanismo diferente. Pregúntale a tu médico cuál se
 
 ## Para saber más
 
-- [Exosomes in Skin Rejuvenation: Systematic Review of Anti-Aging Effects and Clinical Applications](https://pmc.ncbi.nlm.nih.gov/articles/PMC12952817/) — revisado por pares, Institutos Nacionales de Salud de EE. UU. (NIH, en inglés)
-- [Exploring the reality of exosomes in dermatology](https://pmc.ncbi.nlm.nih.gov/articles/PMC11745280/) — revisado por pares, Institutos Nacionales de Salud de EE. UU. (NIH, en inglés)
+- [Exosomes in Skin Rejuvenation: Systematic Review of Anti-Aging Effects and Clinical Applications](https://pmc.ncbi.nlm.nih.gov/articles/PMC12952817/) — Alzahrani y col., *Dermatology Practical & Conceptual*, 2026 (en inglés)
+- [Exploring the reality of exosomes in dermatology](https://pmc.ncbi.nlm.nih.gov/articles/PMC11745280/) — Dal'Forno-Dini y col., *Anais Brasileiros de Dermatologia*, 2025 (en inglés)
 
 ## Cómo ayuda Kern Stem Care
 

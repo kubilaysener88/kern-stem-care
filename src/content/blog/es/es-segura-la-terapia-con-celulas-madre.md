@@ -5,7 +5,7 @@ description: 'Cuáles son los riesgos reales de la terapia con células madre, p
 lang: 'es'
 translationKey: 'stem-cell-therapy-safety'
 pubDate: 2026-09-03
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -54,7 +54,7 @@ Autoridades reguladoras y organizaciones de seguridad del paciente han señalado
 
 ## Cómo Kern Stem Care reduce ese riesgo por ti
 
-Somos una agencia de coordinación, no una clínica — nosotros no aplicamos los tratamientos directamente. Lo que hacemos es la verificación: solo trabajamos con médicos y laboratorios independientes con licencia gubernamental (COFEPRIS), y tu plan de tratamiento lo confirma el médico tratante en una videoevaluación antes de que viajes — no lo decidimos nosotros ni un formulario.
+Somos una agencia de coordinación, no una clínica — nosotros no aplicamos los tratamientos directamente. Lo que hacemos es la verificación: solo trabajamos con clínicas y laboratorios independientes con licencia gubernamental (COFEPRIS), y con médicos cuya *cédula profesional* puedes consultar, y tu plan de tratamiento lo confirma el médico tratante en una videoevaluación antes de que viajes — no lo decidimos nosotros ni un formulario.
 
 En concreto, contestamos públicamente las cuatro preguntas de la tabla de arriba sobre nuestra
 propia red, antes de pedirte que confíes en nadie:
@@ -81,7 +81,7 @@ no ponga el equivalente por escrito es del que hay que cuidarse.
 ## Preguntas frecuentes
 
 ### ¿Es normal sentir molestias después del tratamiento?
-Un poco de dolor, inflamación o moretones en el sitio de la inyección es común y suele resolverse en pocos días. Dolor importante, fiebre o inflamación que empeora — en vez de mejorar — después de 48 horas no es típico y debe reportarse al médico de inmediato.
+Un poco de dolor, inflamación o moretones en el sitio de la inyección es común y suele resolverse en pocos días. Un dolor o una inflamación que siguen empeorando — en vez de mejorar — después de 48 a 72 horas no son típicos: llama al médico ese mismo día. Fiebre o escalofríos, una articulación caliente y muy hinchada, o que no puedes mover ni apoyar, necesitan atención médica urgente. La lista completa está en [¿es normal que duela más antes de mejorar?](/es/blog/es-normal-que-duela-mas-antes-de-mejorar/)
 
 ### ¿Puedo pedir ver el certificado de análisis de las células antes del tratamiento?
 Sí, y deberías hacerlo. Un laboratorio legítimo no tendrá ningún problema en mostrarte la documentación del origen, conteo, viabilidad y pruebas de esterilidad antes de tu procedimiento.

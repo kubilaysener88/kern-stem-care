@@ -5,6 +5,7 @@ description: 'The approved use is transplants for blood diseases; injected into 
 lang: 'en'
 translationKey: 'what-are-stem-cells-used-for'
 pubDate: 2026-11-21
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -132,7 +133,7 @@ licence, the facility's sanitary document and the certificate for your batch of 
 
 ## How Kern Stem Care helps
 
-We send your history and imaging to government-licensed (COFEPRIS) physicians in our partner network, who
+We send your history and imaging to physicians at the government-licensed (COFEPRIS) clinics in our partner network, who
 tell you whether stem cells make sense for what you want to treat — and tell you if they do not. Then we
 coordinate the clinic, the laboratory, the trip and the follow-up in Cancún.
 

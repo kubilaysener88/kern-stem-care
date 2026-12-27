@@ -4,7 +4,7 @@ description: 'How stem cell therapy is regulated in Mexico under COFEPRIS, what 
 lang: 'en'
 translationKey: 'is-stem-cell-therapy-legal'
 pubDate: 2026-06-01
-updatedDate: 2026-09-05
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -16,9 +16,7 @@ draft: false
 ## Short answer
 
 Yes. Regenerative and cellular therapies in Mexico are regulated by the federal health
-authority, **COFEPRIS**. Clinics, physicians and cellular-therapy laboratories must hold
-licences to operate, and receiving treatment from a licensed provider is legal for a visiting
-patient.
+authority, **COFEPRIS**. Clinics and cellular-therapy laboratories need a government licence from COFEPRIS, physicians need a professional licence (*cédula profesional*), and receiving treatment from providers who hold them is legal for a visiting patient.
 
 The harder question is not whether the field is legal. It is whether *the specific clinic in
 front of you* is licensed — and that turns out to be much harder to check than anyone selling
@@ -45,6 +43,7 @@ In the federal register of establishments working with stem cells, the recorded 
 | --- | --- |
 | Medicina regenerativa | Administering regenerative treatments |
 | Banco de células progenitoras o troncales | Storing and banking the cells |
+| Centro de colecta | Collecting cells from the donor or the patient |
 | Disposición y banco … con fines de trasplante | Handling and banking for transplant |
 
 A clinic that administers treatment and a laboratory that prepares the cells need **different**
@@ -79,10 +78,12 @@ regenerativa*](https://www.gob.mx/cms/uploads/attachment/file/411722/SEASS_REGEN
 the federal government's site. It is the document most articles on this subject tell you to
 consult.
 
-Here is what those articles do not tell you. **We downloaded it in September 2026. It contains
-52 establishments, and the most recent licence in it was issued in 2018.**
+Here is what those articles do not tell you. **We downloaded it in September 2026. It contains 52 entries, and the most recent licence in it was issued in 2018.**
+They are entries rather than clinics, because one establishment can appear once for each activity it is
+authorised for. We break the list down state by state in
+[Mexico's cell therapy market](/en/blog/mexico-cell-therapy-market/).
 
-| Year of issue | Establishments listed |
+| Year of issue | Entries |
 | --- | --- |
 | 2015 | 2 |
 | 2016 | 4 |
@@ -147,9 +148,7 @@ Want us to vet this for you instead? [Request a free evaluation →](/en/estimat
 ## Common questions
 
 ### Is it legal for U.S. or Canadian patients to receive stem cell therapy in Mexico?
-Yes — receiving treatment from a government-licensed (COFEPRIS) provider in Mexico is legal.
-What matters is whether the specific clinic, physician, and laboratory are properly licensed,
-which is exactly what we verify before connecting you.
+Yes — receiving treatment at a government-licensed (COFEPRIS) clinic in Mexico is legal. What matters is whether that specific clinic and laboratory hold the right licence, and the physician a valid *cédula profesional*, which is exactly what we verify before connecting you.
 
 ### Is it legal to get a therapy in Mexico that isn't FDA-approved at home?
 Traveling for care that's investigational or not yet approved in your home country is a
@@ -163,7 +162,7 @@ for establishment licences the way there is for physicians. In practice you ask 
 the document and check the name and address on it yourself.
 
 ### Does "government-licensed" mean the therapy itself is approved?
-No — a licence means the clinic, physician, or lab is authorised to operate. It does not mean a
+No — a licence means the clinic or laboratory is authorised to operate. It does not mean a
 specific therapy is approved for a specific condition; many remain investigational, as noted
 above.
 
@@ -181,5 +180,8 @@ not as the answer.
 
 ## How Kern Stem Care helps
 
-We vet providers, coordinate travel, lodging and appointments, and stay with you through
-follow-up — one bilingual coordinator from first call to home.
+We check the licences of the clinic and the laboratory and the physician's *cédula*, and coordinate your
+appointments and your trip — lodging and transfers too, if you want them. One bilingual coordinator stays
+with you from the first call and helps you arrange remote check-ins once you are home.
+
+[Get your free evaluation →](/en/estimate/)

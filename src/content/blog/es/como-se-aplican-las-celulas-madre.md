@@ -5,6 +5,7 @@ description: 'Se aplican con una inyección en la articulación o un suero en la
 lang: 'es'
 translationKey: 'how-stem-cells-are-applied-aftercare'
 pubDate: 2026-11-29
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -14,7 +15,7 @@ draft: false
 
 ## Respuesta corta
 
-Las células madre se aplican de dos maneras: con una **inyección dentro de la articulación** que se trata
+Las células madre se ponen de dos maneras: con una **inyección dentro de la articulación** que se trata
 — rodilla, cadera, hombro o codo — o con un **suero en una vena del brazo**, para el bienestar general. En
 los dos casos es una cita ambulatoria de **30 minutos a hora y media**, sin hospitalización, y regresas a tu
 hotel el mismo día.
@@ -131,20 +132,24 @@ días lo necesita.
 
 ### Cuándo llamar al médico
 
-Llama al médico tratante, o a tu coordinador para que te ponga en contacto, si notas:
+Llama al médico tratante ese mismo día, o a tu coordinador para que te ponga en contacto, si notas:
 
-- Dolor que sigue **empeorando** después de unas dos semanas, en lugar de ceder
+- Dolor o hinchazón que siguen **empeorando** después de 48 a 72 horas, en lugar de estabilizarse o ceder
 - Enrojecimiento o calor que **se extiende** más allá del sitio de la inyección
-- **Fiebre con escalofríos** o sentirte mal en general después de una inyección en la articulación
 - Dolor fuerte que no cede con reposo
+
+**Busca atención médica urgente, estés donde estés,** si después de una inyección en la articulación tienes
+fiebre o escalofríos, la articulación caliente y muy hinchada, un dolor fuerte y repentino, o no puedes moverla
+ni apoyarte en ella. Pueden ser señales de una infección dentro de la articulación: es rara, pero necesita
+tratamiento de inmediato. Explicamos la diferencia en
+[¿es normal que duela más antes de mejorar?](/es/blog/es-normal-que-duela-mas-antes-de-mejorar/)
 
 ## El regreso a casa
 
 La mayoría de los pacientes planea tres días: llega el primero, recibe la aplicación el segundo y vuela de
 regreso el tercero. En [qué esperar en un viaje de turismo médico a Cancún](/es/blog/que-esperar-viaje-turismo-medico-cancun/)
 está el plan día por día. Si hay algo específico que debas cuidar en el vuelo, el médico te lo dice antes
-de que salgas de la clínica, junto con el resto de tus indicaciones. Después, seguimos en contacto contigo
-para el seguimiento.
+de que salgas de la clínica, junto con el resto de tus indicaciones. Ya en casa, tu coordinador sigue disponible y te ayuda a coordinar el seguimiento a distancia con el médico; la atención médica allá no forma parte de la cotización.
 
 ## Preguntas frecuentes
 
@@ -186,10 +191,10 @@ alguien contigo para el regreso al hotel hace todo más llevadero.
 
 ## Cómo ayuda Kern Stem Care
 
-Enviamos tu historial y tus estudios a médicos con licencia gubernamental (COFEPRIS) de
+Enviamos tu historial y tus estudios a los médicos de las clínicas con licencia gubernamental (COFEPRIS) de
 [nuestra red de aliados](/es/about/#nuestra-red), que te dicen antes del viaje qué vía corresponde a tu
 caso y qué cuidados vas a necesitar. La aplicación la realiza directamente el médico tratante en una
-clínica con licencia; nosotros coordinamos la clínica, el laboratorio, el viaje y el seguimiento, para que
+clínica con licencia; nosotros coordinamos la clínica, el laboratorio, el viaje y el acompañamiento en Cancún, para que
 llegues sabiendo qué va a pasar en cada paso.
 
 [Obtén tu evaluación gratuita →](/es/cotizacion/)

@@ -40,7 +40,7 @@ const posts = (await getCollection('blog', (p) => p.data.lang === lang && !p.dat
   (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()
 );
 const slugOf = (id: string) => id.replace(/^[a-z]{2}\//, '');
-const fmtDate = (d: Date) => new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric' }).format(d);
+const fmtDate = (d: Date) => new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(d);
 ---
 
 <SiteLayout lang={lang} title={t.metaTitle} description={t.metaDesc}>

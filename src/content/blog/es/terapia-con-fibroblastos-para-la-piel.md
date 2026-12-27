@@ -5,7 +5,7 @@ description: 'Para qué sirve la terapia con fibroblastos en la piel, en qué se
 lang: 'es'
 translationKey: 'fibroblast-therapy-skin'
 pubDate: 2026-09-17
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -119,7 +119,7 @@ los riesgos específicos contigo antes del tratamiento.
 ## Para saber más
 
 - [LAVIV (azficel-T)](https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/laviv-azficel-t) — Administración de Alimentos y Medicamentos de EE. UU. (FDA, en inglés)
-- [A comprehensive evaluation of dermal fibroblast therapy in aesthetic and regenerative medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC11416016/) — revisado por pares, Institutos Nacionales de Salud de EE. UU. (NIH, en inglés)
+- [A comprehensive evaluation of dermal fibroblast therapy in clinical trials for treating skin disorders and cosmetic applications: a scoping review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11416016/) — Rahnama y col., *Stem Cell Research & Therapy*, 2024 (en inglés)
 - [A pilot study comparing the efficacy of autologous cultured fibroblast injections](https://www.nature.com/articles/s41598-023-33786-9) — revisado por pares, Scientific Reports (Nature, en inglés)
 
 ## Cómo ayuda Kern Stem Care

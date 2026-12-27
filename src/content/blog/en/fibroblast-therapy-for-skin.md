@@ -5,7 +5,7 @@ description: 'What fibroblast therapy does for the skin, how it differs from a P
 lang: 'en'
 translationKey: 'fibroblast-therapy-skin'
 pubDate: 2026-09-17
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -100,8 +100,7 @@ should come with its certificate of analysis — source, infectious-disease test
 treating physician reviews that risk with you at your evaluation.
 
 ### Can I get a "plasma fibroblast" (Plasma Pen) treatment through Kern Stem Care?
-No. We coordinate access to the cell-based fibroblast therapy described above, delivered by licensed physicians
-at our partner clinics. A Plasma Pen treatment is a different, device-based procedure and isn't part of what we
+No. We coordinate access to the cell-based fibroblast therapy described above, delivered by licensed physicians at our partner clinics. A Plasma Pen treatment is a different, device-based procedure and isn't part of what we
 coordinate.
 
 ### Does it hurt?
@@ -112,7 +111,7 @@ treatment.
 ## Further reading
 
 - [LAVIV (azficel-T)](https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/laviv-azficel-t) — U.S. Food and Drug Administration
-- [A comprehensive evaluation of dermal fibroblast therapy in aesthetic and regenerative medicine](https://pmc.ncbi.nlm.nih.gov/articles/PMC11416016/) — peer-reviewed, National Institutes of Health (NIH)
+- [A comprehensive evaluation of dermal fibroblast therapy in clinical trials for treating skin disorders and cosmetic applications: a scoping review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11416016/) — Rahnama et al., *Stem Cell Research & Therapy*, 2024
 - [A pilot study comparing the efficacy of autologous cultured fibroblast injections](https://www.nature.com/articles/s41598-023-33786-9) — peer-reviewed, Scientific Reports (Nature)
 
 ## How Kern Stem Care helps

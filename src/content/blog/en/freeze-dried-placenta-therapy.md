@@ -5,7 +5,7 @@ description: 'What freeze-dried placenta therapy is, what the published research
 lang: 'en'
 translationKey: 'freeze-dried-placenta-therapy'
 pubDate: 2026-09-21
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -78,4 +78,4 @@ No — like the other therapies we coordinate, it's considered investigational a
 
 ## Have someone else review your case
 
-We're a coordination agency, not a clinic: we only work with independent physicians and laboratories that hold a government licence (COFEPRIS), and your plan is confirmed by the treating physician in a video evaluation — not by us or a form. [Request a free evaluation →](/en/estimate/)
+We're a coordination agency, not a clinic: we only work with independent clinics and laboratories that hold a government licence (COFEPRIS), and your plan is confirmed by the treating physician in a video evaluation — not by us or a form. [Request a free evaluation →](/en/estimate/)

@@ -5,6 +5,7 @@ description: 'Usually not: Blue Cross Blue Shield’s federal plan and most U.S.
 lang: 'en'
 translationKey: 'stem-cell-insurance-payment'
 pubDate: 2026-10-25
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -123,9 +124,14 @@ and our comparison of [Cancún, Tijuana and the U.S.](/en/blog/stem-cell-therapy
 
 ### Does Blue Cross Blue Shield cover stem cell therapy?
 Not for orthopedic uses such as knee or back injections, as a rule. Blue Cross Blue Shield is a group
-of separate companies, each with its own policies, but the federal employee program's policy and those
-of several state plans list mesenchymal stem cell therapy as investigational for orthopedic
-applications. Check your own plan's medical policy or call the number on your card.
+of separate companies, each with its own policies, but the federal employee program's 2026 policy lists mesenchymal stem cell therapy as investigational for all
+orthopedic applications, and says investigational procedures are not covered. Check your own plan's medical
+policy or call the number on your card.
+
+### Does Anthem cover stem cell therapy?
+Not for joints. Anthem's policy, last reviewed in May 2026, classes stem cell therapy as investigational and not
+medically necessary for orthopedic, autoimmune, inflammatory and degenerative conditions. The same document
+puts platelet-rich plasma (PRP) injections in that category. Transplants for blood diseases fall under separate policies.
 
 ### Will my insurance cover stem cell therapy for knees?
 Generally not. Knee injections are the most studied use, but the evidence is still short of what
@@ -152,14 +158,15 @@ candidate and you have the written quote.
 - [Publication 502, Medical and Dental Expenses](https://www.irs.gov/publications/p502) — Internal Revenue Service
 - [Travel outside the U.S.](https://www.medicare.gov/coverage/travel-outside-the-u.s.) and [Medicare Coverage Outside the United States](https://www.medicare.gov/publications/11037-medicare-coverage-outside-the-united-states.pdf) — Medicare.gov
 - [Stem Cell Transplantation (NCD 110.23)](https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?ncdid=366) — Centers for Medicare & Medicaid Services
-- [Orthopedic Applications of Stem Cell Therapy (policy 8.01.52)](https://www.fepblue.org/-/media/PDFs/Medical-Policies/2024/March/Mar-2024-Medical-Policies/Remove---Replace/80152-Orthopedic-Applications-of.pdf) — Blue Cross Blue Shield Federal Employee Program
+- [Orthopedic Applications of Stem Cell Therapy (policy 8.01.52)](https://www.fepblue.org/-/media/PDFs/Medical-Policies/2026/January/Medical-Policies/Remove-and-Replace/80152-Orthopedic-Applications-of-Stem-Cell.pdf) — Blue Cross Blue Shield Federal Employee Program, effective January 2026
+- [Therapeutic Use of Stem Cells, Blood and Bone Marrow Products (TRANS.00035)](https://www.anthem.com/medpolicies/abc/active/mp_pw_b094276.html) — Anthem, last reviewed May 2026
 - [Out-of-country OHIP covered services](https://www.ontario.ca/page/out-country-ohip-covered-services-physicians) — Government of Ontario
 - [Travelling outside Canada to receive medical care](https://travel.gc.ca/travelling/health-safety/medical-care-outside-canada) — Government of Canada
 - [Lines 33099 and 33199: eligible medical expenses](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html) — Canada Revenue Agency
 
 ## How Kern Stem Care helps
 
-We send your history to government-licensed (COFEPRIS) physicians in our
+We send your history to physicians at the government-licensed (COFEPRIS) clinics in our
 [partner network](/en/about/#our-network), and they tell you whether the treatment makes sense for your
 case before you spend anything. Then we coordinate the clinic, the laboratory and the
 [trip to Cancún](/en/blog/what-to-expect-medical-travel-cancun/), with every cost in writing and a

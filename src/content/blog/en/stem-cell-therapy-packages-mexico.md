@@ -5,6 +5,7 @@ description: 'Stem cell packages in Mexico are listed from about $4,000 to $15,0
 lang: 'en'
 translationKey: 'stem-cell-packages-payment'
 pubDate: 2026-11-12
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -142,7 +143,7 @@ has reviewed your case. With us there is no deposit at any stage.
 
 ## How Kern Stem Care helps
 
-We send your history to government-licensed (COFEPRIS) physicians in our
+We send your history to physicians at the government-licensed (COFEPRIS) clinics in our
 [partner network](/en/about/#our-network). They tell you whether a treatment makes sense for
 your case before you spend anything. If it does, you get one itemized quote — treatment and
 travel on separate lines — and we coordinate the clinic, the laboratory and the

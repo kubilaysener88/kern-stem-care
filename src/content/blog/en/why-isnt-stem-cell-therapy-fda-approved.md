@@ -5,6 +5,7 @@ description: 'In the U.S., lab-grown stem cells count as a drug and need FDA app
 lang: 'en'
 translationKey: 'stem-cell-fda-usa-vs-mexico'
 pubDate: 2026-12-07
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -119,9 +120,7 @@ pain](/en/blog/stem-cell-therapy-arthritis-joint-pain/).
 
 ### Is it legal for an American to get stem cell therapy in Mexico?
 
-Yes. Receiving treatment from a government-licensed (COFEPRIS) provider in Mexico is legal for a
-visiting patient. What matters is whether that specific laboratory, clinic and physician hold the
-licences for what they do.
+Yes. Receiving treatment at a government-licensed (COFEPRIS) clinic in Mexico is legal for a visiting patient. What matters is whether that specific clinic and laboratory hold the licence for what they do, and the physician a valid *cédula profesional*.
 
 ### Is it cheaper in Mexico because the rules are looser?
 

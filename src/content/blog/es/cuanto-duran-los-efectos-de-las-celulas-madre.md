@@ -5,6 +5,7 @@ description: 'Qué midieron de verdad los estudios sobre cuánto dura la terapia
 lang: 'es'
 translationKey: 'stem-cell-therapy-duration-repeat'
 pubDate: 2026-10-21
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -123,10 +124,8 @@ Los relatos de pacientes suelen ubicarlo entre las primeras semanas y el sexto m
 
 ## Cómo te acompaña Kern Stem Care
 
-Enviamos tu historial y tus estudios de imagen a médicos con licencia gubernamental (COFEPRIS) de
+Enviamos tu historial y tus estudios de imagen a los médicos de las clínicas con licencia gubernamental (COFEPRIS) de
 [nuestra red de aliados](/es/about/#nuestra-red). Ellos te dicen qué es realista para tu articulación,
-incluido si una segunda sesión podría llegar a formar parte del plan. Después coordinamos la clínica, el
-laboratorio, el viaje a Cancún y el seguimiento cuando vuelves a casa, con cada costo por escrito antes
-de que compres un vuelo.
+incluido si una segunda sesión podría llegar a formar parte del plan. Después coordinamos la clínica, el laboratorio y el viaje a Cancún, con cada costo por escrito antes de que compres un vuelo. Cuando vuelves a casa, te ayudamos a coordinar el seguimiento a distancia con el médico.
 
 [Obtén tu evaluación gratuita →](/es/cotizacion/)

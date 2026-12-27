@@ -5,6 +5,7 @@ description: 'Su uso aprobado es el trasplante para enfermedades de la sangre; i
 lang: 'es'
 translationKey: 'what-are-stem-cells-used-for'
 pubDate: 2026-11-21
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -137,7 +138,7 @@ nuestra [guía para elegir clínica](/es/como-elegir-clinica/), y las licencias 
 
 ## Cómo ayuda Kern Stem Care
 
-Enviamos tu historial y tus estudios a médicos con licencia gubernamental (COFEPRIS) de nuestra red de
+Enviamos tu historial y tus estudios a los médicos de las clínicas con licencia gubernamental (COFEPRIS) de nuestra red de
 aliados, que te dicen si las células madre tienen sentido para lo que quieres tratar — y si no, también te
 lo dicen. Después coordinamos la clínica, el laboratorio, el viaje y el seguimiento en Cancún.
 

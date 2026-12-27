@@ -5,6 +5,7 @@ description: 'What the research shows about stem cells for bone — non-healing 
 lang: 'en'
 translationKey: 'stem-cell-therapy-bone-regeneration'
 pubDate: 2026-09-28
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -114,9 +115,9 @@ for what that means in practice.
 
 ## How Kern Stem Care helps
 
-We send your imaging and history to government-licensed (COFEPRIS) physicians in our partner network, who
+We send your imaging and history to physicians at the government-licensed (COFEPRIS) clinics in our partner network, who
 tell you whether your case is a reasonable candidate and which approach the evidence supports. If it is,
-we coordinate the clinic, the laboratory, the travel and the follow-up — so you arrive knowing exactly
+we coordinate the clinic, the laboratory, the travel and your support in Cancún — so you arrive knowing exactly
 what is planned and why.
 
 [Get your free evaluation →](/en/estimate/)

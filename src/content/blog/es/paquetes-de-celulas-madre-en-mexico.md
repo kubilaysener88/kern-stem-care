@@ -5,6 +5,7 @@ description: 'Los paquetes de células madre en México se anuncian desde $4,000
 lang: 'es'
 translationKey: 'stem-cell-packages-payment'
 pubDate: 2026-11-12
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -142,7 +143,7 @@ un médico revisó tu caso. Con nosotros no hay anticipo en ninguna etapa.
 
 ## Cómo te acompaña Kern Stem Care
 
-Enviamos tu historial a médicos con licencia gubernamental (COFEPRIS) de nuestra
+Enviamos tu historial a los médicos de las clínicas con licencia gubernamental (COFEPRIS) de nuestra
 [red de aliados](/es/about/#nuestra-red). Ellos te dicen si un tratamiento tiene sentido en tu
 caso antes de que gastes nada. Si lo tiene, recibes una sola cotización desglosada — tratamiento
 y viaje en líneas separadas — y coordinamos la clínica, el laboratorio y el

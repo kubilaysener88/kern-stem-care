@@ -5,7 +5,7 @@ description: 'What the research actually shows about mesenchymal stem cell thera
 lang: 'en'
 translationKey: 'stem-cell-therapy-arthritis-joint-pain'
 pubDate: 2026-09-07
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -16,12 +16,12 @@ draft: false
 
 ## Short answer
 
-**[Mesenchymal stem cell (MSC) therapy](/en/services/stem-cells/)** for knee and joint arthritis is one of the
-more extensively studied applications of cellular therapy. Multiple systematic reviews and meta-analyses of
-clinical trials report meaningful improvements in pain and physical function after intra-articular MSC
-injection — but researchers are also clear that some of that improvement may come from placebo and other
-contextual effects, and that long-term safety and effectiveness data from large trials is still limited.
-It is not a guaranteed cure, and it is not right for every case — a licensed physician evaluates that.
+**[Mesenchymal stem cell (MSC) therapy](/en/services/stem-cells/)** for knee and joint arthritis is one of the more
+extensively studied applications of cellular therapy, and what it shows is a **possible but small benefit**. The
+2025 Cochrane review, with seven trials and 445 people, found about **1.2 points less pain on a 10-point scale**
+than with a placebo injection, up to six months and on low-certainty evidence. In the MILES trial, with 480
+people, it did not beat cortisone at one year. It has not been shown to rebuild the joint, and it is not right for
+every case — the treating physician evaluates that.
 
 ## What the research actually shows
 
@@ -45,8 +45,9 @@ It is not a guaranteed cure, and it is not right for every case — a licensed p
 What the research shows — and who tends to be a candidate — changes from joint to joint. We cover each one
 separately:
 
-- **Knee:** [can stem cells repair knee cartilage?](/en/blog/can-stem-cells-repair-knee-cartilage/)
-  and [what stem cell therapy for the knees costs](/en/blog/stem-cell-therapy-for-knees-cost/)
+- **Knee:** [can stem cells repair knee cartilage?](/en/blog/can-stem-cells-repair-knee-cartilage/),
+  [what it costs](/en/blog/stem-cell-therapy-for-knees-cost/)
+  and [how it compares with cortisone, gel shots and PRP](/en/blog/knee-injections-cortisone-gel-prp-stem-cells/)
 - **Hip:** [stem cell therapy for the hip](/en/blog/stem-cell-therapy-for-hip/)
 - **Shoulder:** [stem cell therapy for the shoulder and rotator cuff](/en/blog/stem-cell-therapy-for-shoulder-rotator-cuff/)
 - **Spine:** [stem cells for back pain and herniated discs](/en/blog/stem-cell-therapy-for-back-pain-herniated-disc/)
@@ -92,11 +93,13 @@ Both are studied for joint-related concerns, but they're different biological ap
 
 ## Further reading
 
-- [Mesenchymal stem cells in knee osteoarthritis treatment: A systematic review and meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC7452318/) — peer-reviewed, National Institutes of Health (NIH)
-- [Contextual effects of mesenchymal stem cell injections for knee osteoarthritis: systematic review and meta-analysis of randomized controlled trials](https://pmc.ncbi.nlm.nih.gov/articles/PMC12487426/) — peer-reviewed, National Institutes of Health (NIH)
+- [Stem cell injections for osteoarthritis of the knee](https://doi.org/10.1002/14651858.CD013342.pub2) — Whittle et al., Cochrane, 2025
+- [Cell-based versus corticosteroid injections for knee pain in osteoarthritis](https://doi.org/10.1038/s41591-023-02632-w) — Mautner et al., *Nature Medicine*, 2023, the MILES trial
+- [Mesenchymal stem cells in knee osteoarthritis treatment: A systematic review and meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC7452318/) — Song et al., *Journal of Orthopaedic Translation*, 2020
+- [Contextual effects of mesenchymal stem cell injections for knee osteoarthritis: systematic review and meta-analysis of randomized controlled trials](https://pmc.ncbi.nlm.nih.gov/articles/PMC12487426/) — Yin et al., *Frontiers in Medicine*, 2025
 
 ## How Kern Stem Care helps
 
-We connect you with government-licensed (COFEPRIS) physicians who review your specific case, explain realistic outcomes,
-and coordinate every part of the trip — so you get a straight answer before you travel, not a sales pitch.
-Request a free evaluation to start.
+We connect you with physicians at government-licensed (COFEPRIS) clinics who review your specific case and explain realistic outcomes, and we coordinate every part of the trip — so you get a straight answer before you travel, not a sales pitch.
+
+[Get your free evaluation →](/en/estimate/)

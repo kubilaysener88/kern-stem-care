@@ -5,7 +5,7 @@ description: 'Para qué sirve el implante de placenta liofilizada, qué muestra 
 lang: 'es'
 translationKey: 'freeze-dried-placenta-therapy'
 pubDate: 2026-09-21
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -78,4 +78,4 @@ No — como las demás terapias que coordinamos, se considera de investigación 
 
 ## Que alguien más revise tu caso
 
-Somos una agencia de coordinación, no una clínica: solo trabajamos con médicos y laboratorios independientes con licencia gubernamental (COFEPRIS), y tu plan lo confirma el médico tratante en una videoevaluación — no nosotros ni un formulario. [Obtén tu evaluación gratuita →](/es/cotizacion/)
+Somos una agencia de coordinación, no una clínica: solo trabajamos con clínicas y laboratorios independientes con licencia gubernamental (COFEPRIS), y tu plan lo confirma el médico tratante en una videoevaluación — no nosotros ni un formulario. [Obtén tu evaluación gratuita →](/es/cotizacion/)

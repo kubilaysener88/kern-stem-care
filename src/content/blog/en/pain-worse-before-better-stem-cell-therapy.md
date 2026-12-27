@@ -5,6 +5,7 @@ description: 'Why a temporary flare of pain or swelling after a joint injection 
 lang: 'en'
 translationKey: 'flare-before-improvement'
 pubDate: 2026-09-03
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -14,16 +15,18 @@ draft: false
 
 ## Short answer
 
-Often, yes — a temporary "flare" of increased pain, swelling, or stiffness in the days after a joint injection is a recognized and fairly common response, and it isn't necessarily a sign that anything went wrong. That said, there's an important difference between an expected flare and a warning sign that needs medical attention, and it's worth knowing which is which before your procedure.
+Often, yes. A temporary "flare" of extra pain, swelling, or stiffness is common in the **first two or three days** after a stem cell injection into a joint, and it usually eases over **one to two weeks**. It doesn't necessarily mean anything went wrong.
+
+What isn't expected is pain or swelling that is **still getting worse after 48 to 72 hours**: call your treating physician that same day. And with fever or chills, a hot, very swollen joint, sudden severe pain, or a joint you can't move or put weight on, get urgent medical care, because it could be an infection.
 
 ## Why a flare happens
 
-Injecting cells (or PRP) into a joint introduces a local inflammatory and healing response on purpose — that response is part of how the tissue-repair process is thought to start. On top of that, the needle itself causes minor trauma to the tissue. Between those two things, it's common for the treated area to feel more irritated before it starts to feel better, rather than improving in a straight line from day one. This "flare response" pattern is documented for orthobiologic injections generally, including in [peer-reviewed research on intra-articular PRP injections](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8903265/).
+Injecting cells (or PRP) into a joint introduces a local inflammatory and healing response on purpose — that response is part of how the tissue-repair process is thought to start. On top of that, the needle itself causes minor trauma to the tissue. Between those two things, it's common for the treated area to feel more irritated before it starts to feel better, rather than improving in a straight line from day one. Trials do record it. In the U.S. MILES trial, with 480 people, the knee swelled more often after umbilical-cord cells (24%) than after a cortisone shot (7%), and there were no serious adverse events from the procedure. In a small trial with placental cells, four of the patients who received them had mild swelling and more local pain, which went away within 48 to 72 hours.
 
 ## What a normal flare typically looks like
 
 - **Onset:** Usually within the first 24–72 hours after the injection.
-- **Duration:** Commonly resolves within one to two weeks; some patients report it lingering longer, into the six-to-eight-week range, before they notice clear improvement.
+- **Peak and duration:** It should stop building after the first two or three days, then ease over one to two weeks. If you still have a clear flare after two weeks, tell your physician, even if it is mild.
 - **What it feels like:** Increased soreness, stiffness, warmth, or mild swelling localized to the treated joint — generally trending toward *better*, even if slowly, rather than steadily worse.
 
 ## What actually helps during a flare
@@ -31,22 +34,28 @@ Injecting cells (or PRP) into a joint introduces a local inflammatory and healin
 - **Rest the joint** more than usual for the first several days.
 - **Ice**, applied as your provider recommends, can help with comfort.
 - **Ask before taking anti-inflammatories.** Some physicians advise against NSAIDs right after treatment, since they may blunt the inflammatory response the therapy is trying to trigger — this is a question for your treating physician, not something to decide on your own.
-- **Give it time.** A flare that's easing week over week, even slowly, is generally the expected pattern — not a reason to panic on day 3.
+- **Watch the direction, not just the level.** A sore knee on day 3 that hurts no more than it did on day 2 fits the expected pattern. One that hurts more every day does not.
 
 ## When it's not a normal flare
 
-Contact your treating physician promptly if you notice:
-- Pain that keeps getting *worse* past the two-week mark instead of plateauing or easing
-- Redness or warmth that's spreading, rather than staying localized to the injection site
-- Fever, chills, or feeling generally unwell
-- Severe, unrelenting pain that isn't responding to rest
+**Call your treating physician the same day** if:
 
-These aren't typical of a normal post-injection flare, and a physician should evaluate them directly rather than you trying to judge it from an article online.
+- Pain or swelling is still getting *worse* after 48 to 72 hours, instead of leveling off or easing
+- Redness or warmth is spreading beyond the injection site
+- Pain is severe and rest doesn't touch it
+
+**Get urgent medical care, wherever you are,** if you have:
+
+- Fever, chills, or you feel generally unwell after a joint injection
+- A hot, very swollen joint, or sudden severe pain in it
+- A joint you can't move or put weight on
+
+These can be signs of septic arthritis, an infection inside the joint. It is rare: in two hospital series of cortisone injections, it followed fewer than 1 in 1,000. But it needs treatment right away, and not everyone who has it runs a fever. It can also show up late. In one of those series, half of the cases were diagnosed more than three weeks after the injection, so take these signs seriously even if you are already home. Tell whoever sees you that you had a joint injection, and when.
 
 ## Frequently asked questions
 
 ### How is a normal flare different from an infection?
-A flare is generally localized soreness, stiffness, or mild swelling that trends toward improvement, without fever or spreading redness. An infection more often comes with fever, spreading warmth/redness, or pain that keeps escalating rather than easing — see [our full breakdown of real risks and red flags →](/en/blog/is-stem-cell-therapy-safe/).
+A flare is generally localized soreness, stiffness, or mild swelling that trends toward improvement, without fever or spreading redness. An infection more often comes with fever, spreading warmth or redness, a joint you can't move, or pain that keeps climbing after 48 to 72 hours. If in doubt, don't wait: have it seen the same day. See [our full breakdown of real risks and red flags →](/en/blog/is-stem-cell-therapy-safe/).
 
 ### Does everyone experience a flare?
 No — patient reports vary widely; some notice a flare, others don't notice much of anything unusual after the procedure. Neither pattern by itself tells you whether the treatment is "working."
@@ -59,8 +68,12 @@ That depends on your specific procedure, the joint treated, and your physician's
 
 ## Further reading
 
-- [Post-Treatment Care: What You Should Do After Stem Cell Injection](https://avidsportsmed.com/post-treatment-care-what-you-should-do-after-stem-cell-injection/) — Avid Sports Medicine
-- [Effects of intra-articular PRP injections](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8903265/) — peer-reviewed, National Institutes of Health (NIH)
+- [Septic arthritis](https://www.nhs.uk/conditions/septic-arthritis/) — NHS (United Kingdom)
+- [Cell-based versus corticosteroid injections for knee pain in osteoarthritis: a randomized phase 3 trial](https://doi.org/10.1038/s41591-023-02632-w) — Mautner et al., *Nature Medicine*, 2023 (the MILES trial)
+- [Safety and efficacy of allogenic placental mesenchymal stem cells for treating knee osteoarthritis: a pilot study](https://doi.org/10.1016/j.jcyt.2018.11.003) — Khalifeh Soltani et al., *Cytotherapy*, 2019
+- [Postprocedure protocols after intraarticular orthobiologic injections — a scoping review](https://doi.org/10.1002/pmrj.13271) — Kruse et al., *PM&R*, 2025
+- [Septic arthritis following intra-articular corticosteroid injections: a retrospective analysis](https://doi.org/10.1007/s00402-026-06262-y) — Mueller et al., *Archives of Orthopaedic and Trauma Surgery*, 2026
+- [Low frequency of septic arthritis after arthrocentesis and intra-articular glucocorticoid injection](https://doi.org/10.1080/03009742.2019.1584329) — Petersen et al., *Scandinavian Journal of Rheumatology*, 2019
 
 ## Not sure what to expect for your specific case?
 

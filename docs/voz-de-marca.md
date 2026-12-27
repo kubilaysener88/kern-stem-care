@@ -16,8 +16,10 @@ https://kernstemcare.com/es/ y compara.
 ## 1. Quiénes somos, en una frase
 
 Kern Stem Care es una **agencia de coordinación médica** en Cancún que acompaña a
-pacientes internacionales — sobre todo de EE.UU. y Canadá — hacia clínicas, médicos y
-laboratorios independientes con licencia gubernamental (COFEPRIS).
+pacientes internacionales — sobre todo de EE.UU. y Canadá — hacia clínicas y
+laboratorios independientes con licencia gubernamental (COFEPRIS), y médicos con *cédula
+profesional*. COFEPRIS da licencia a los establecimientos, no a los médicos: nunca escribas
+"médicos con licencia COFEPRIS".
 
 **No somos una clínica y nunca escribimos como si lo fuéramos.** La atención médica la
 brinda el proveedor aliado. Nosotros verificamos, coordinamos y acompañamos.

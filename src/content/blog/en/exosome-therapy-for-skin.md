@@ -5,7 +5,7 @@ description: 'What exosome therapy for skin is, what the research says about fin
 lang: 'en'
 translationKey: 'exosome-therapy-skin'
 pubDate: 2026-09-15
-updatedDate: 2026-12-09
+updatedDate: 2026-12-27
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -80,8 +80,8 @@ different mechanism. Ask your physician which fits your goals and case.
 
 ## Further reading
 
-- [Exosomes in Skin Rejuvenation: Systematic Review of Anti-Aging Effects and Clinical Applications](https://pmc.ncbi.nlm.nih.gov/articles/PMC12952817/) — peer-reviewed, National Institutes of Health (NIH)
-- [Exploring the reality of exosomes in dermatology](https://pmc.ncbi.nlm.nih.gov/articles/PMC11745280/) — peer-reviewed, National Institutes of Health (NIH)
+- [Exosomes in Skin Rejuvenation: Systematic Review of Anti-Aging Effects and Clinical Applications](https://pmc.ncbi.nlm.nih.gov/articles/PMC12952817/) — Alzahrani et al., *Dermatology Practical & Conceptual*, 2026
+- [Exploring the reality of exosomes in dermatology](https://pmc.ncbi.nlm.nih.gov/articles/PMC11745280/) — Dal'Forno-Dini et al., *Anais Brasileiros de Dermatologia*, 2025
 
 ## How Kern Stem Care helps
 
