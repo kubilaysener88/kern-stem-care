@@ -102,6 +102,8 @@ const ROUTES = [
   '/es/blog/celulas-madre-mesenquimales',
   '/en/blog/why-isnt-stem-cell-therapy-fda-approved',
   '/es/blog/por-que-las-celulas-madre-no-estan-aprobadas-por-la-fda',
+  '/en/blog/what-are-exosomes-uses-cost',
+  '/es/blog/exosomas-que-son-para-que-sirven-precio',
   // Partner and team detail pages. These were never covered: the partner pages
   // are photo galleries and credential badges, which is exactly where contrast
   // and alt-text problems hide, and Y&H Clinic went public with six photos.
