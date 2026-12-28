@@ -32,14 +32,14 @@ clínica; COFEPRIS siempre explicado; sin promesas ni cifras de éxito.
 
 ## Descripción corta (≤ 250 caracteres)
 
-**ES (223 caracteres):**
-Agencia de coordinación médica en Cancún. Te acompañamos hacia clínicas, médicos y
-laboratorios independientes con licencia gubernamental (COFEPRIS): evaluación por Zoom
-sin costo, precios publicados y coordinador bilingüe.
+**ES (220 caracteres):**
+Agencia de coordinación médica en Cancún. Te acompañamos hacia clínicas y
+laboratorios con licencia gubernamental (COFEPRIS) y médicos con cédula: evaluación por
+Zoom sin costo, precios publicados y coordinador bilingüe.
 
-**EN (213 caracteres):**
-Medical coordination agency in Cancún. We guide patients to independent clinics,
-physicians and labs that hold a government licence (COFEPRIS): a free Zoom evaluation,
+**EN (211 caracteres):**
+Medical coordination agency in Cancún. We guide patients to clinics and labs
+with a government licence (COFEPRIS) and to licensed physicians: a free Zoom evaluation,
 published prices and a bilingual coordinator.
 
 ---
@@ -49,8 +49,8 @@ published prices and a bilingual coordinator.
 **ES:**
 
 Kern Stem Care es una agencia de coordinación médica en Cancún. Acompañamos a pacientes
-de Estados Unidos, Canadá y México hacia clínicas, médicos y laboratorios independientes
-con licencia gubernamental (COFEPRIS) para terapias regenerativas: células madre
+de Estados Unidos, Canadá y México hacia clínicas y laboratorios independientes
+con licencia gubernamental (COFEPRIS) y médicos con cédula profesional, para terapias regenerativas: células madre
 mesenquimales, exosomas, fibroblastos e implante de placenta liofilizada.
 
 La atención médica la brinda directamente el proveedor aliado; nosotros verificamos su
@@ -74,8 +74,8 @@ según cada persona.
 **EN:**
 
 Kern Stem Care is a medical coordination agency in Cancún, Mexico. We guide patients from
-the United States, Canada and Mexico to independent clinics, physicians and laboratories
-that hold a government licence (COFEPRIS) for regenerative therapies: mesenchymal stem
+the United States, Canada and Mexico to independent clinics and laboratories
+that hold a government licence (COFEPRIS), and to licensed physicians, for regenerative therapies: mesenchymal stem
 cells, exosomes, fibroblasts and freeze-dried placenta implants.
 
 Medical care is provided directly by the partner provider. We verify their licence and
