@@ -5,7 +5,7 @@ description: 'Stem cell injections may ease knee pain, but rebuilding cartilage 
 lang: 'en'
 translationKey: 'stem-cell-knee-cartilage-repair'
 pubDate: 2026-10-22
-updatedDate: 2026-12-27
+updatedDate: 2027-01-02
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -116,6 +116,7 @@ pain and function, and agree with your physician in advance on how to measure th
 ### Can a stem cell injection help me avoid a knee replacement?
 No trial has shown that. Some people use injections to manage symptoms while they put off surgery, but
 whether that delays a replacement has not been established. Be wary of any provider who promises it.
+What can put it off is in [alternatives to knee replacement surgery](/en/blog/alternatives-to-knee-replacement-surgery/).
 
 ### How long until I know whether it worked?
 Most patient reports place any change between the first few weeks and about six months. See

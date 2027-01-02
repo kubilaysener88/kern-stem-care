@@ -5,7 +5,7 @@ description: 'Las inyecciones de células madre pueden aliviar el dolor de rodil
 lang: 'es'
 translationKey: 'stem-cell-knee-cartilage-repair'
 pubDate: 2026-10-22
-updatedDate: 2026-12-27
+updatedDate: 2027-01-02
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -125,7 +125,8 @@ cómo medirlos.
 ### ¿Una inyección de células madre puede evitar que me pongan una prótesis de rodilla?
 Ningún ensayo lo ha demostrado. Hay quien usa las inyecciones para manejar los síntomas mientras pospone
 la cirugía, pero no está comprobado que eso retrase la prótesis. Desconfía de cualquier proveedor que lo
-prometa.
+prometa. Qué sí puede aplazarla está en
+[alternativas a la prótesis de rodilla](/es/blog/alternativas-a-la-protesis-de-rodilla/).
 
 ### ¿Cuánto tardaré en saber si funcionó?
 La mayoría de los relatos de pacientes ubican cualquier cambio entre las primeras semanas y unos seis

@@ -5,6 +5,7 @@ description: 'Cortisone, gel shots, PRP or stem cells for knee arthritis: how mu
 lang: 'en'
 translationKey: 'knee-injections-compared'
 pubDate: 2026-12-27
+updatedDate: 2027-01-02
 author: 'Kern Stem Care'
 reviewedBy: 'Beleguí Sánchez Guzmán, MD — Professional licence 11082915'
 scienceReviewedBy: 'Teresita Irais Álvarez Olvera, BSc Biology — Professional licence 10506533'
@@ -97,7 +98,8 @@ There is no recipe for every knee, but this is a reasonable order to talk throug
 4. **PRP or stem cells, if that wasn't enough** and your wear is mild to moderate. Go in with your eyes open: you will
    usually pay out of pocket, and the evidence is weaker.
 5. **A surgeon, if the cartilage is worn through** and pain is running your life. No injection replaces a knee
-   replacement when you truly need one.
+   replacement when you truly need one. The signs are in
+   [alternatives to knee replacement surgery](/en/blog/alternatives-to-knee-replacement-surgery/).
 
 If your doctor has already brought up a knee replacement, check with them before having any injection. Orthopedic
 surgeons ask for at least three months between a cortisone shot and the operation, because of the risk of infection.

@@ -106,6 +106,8 @@ const ROUTES = [
   '/es/blog/exosomas-que-son-para-que-sirven-precio',
   '/en/blog/knee-injections-cortisone-gel-prp-stem-cells',
   '/es/blog/infiltracion-de-rodilla-cortisona-acido-hialuronico-prp-celulas-madre',
+  '/en/blog/alternatives-to-knee-replacement-surgery',
+  '/es/blog/alternativas-a-la-protesis-de-rodilla',
   // Partner and team detail pages. These were never covered: the partner pages
   // are photo galleries and credential badges, which is exactly where contrast
   // and alt-text problems hide, and Y&H Clinic went public with six photos.

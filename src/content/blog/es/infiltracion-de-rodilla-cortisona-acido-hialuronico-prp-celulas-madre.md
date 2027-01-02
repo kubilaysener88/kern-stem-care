@@ -5,6 +5,7 @@ description: 'Cortisona, ácido hialurónico, PRP o células madre en la rodilla
 lang: 'es'
 translationKey: 'knee-injections-compared'
 pubDate: 2026-12-27
+updatedDate: 2027-01-02
 author: 'Kern Stem Care'
 reviewedBy: 'Dra. Beleguí Sánchez Guzmán — Cédula profesional 11082915'
 scienceReviewedBy: 'Biól. Teresita Irais Álvarez Olvera — Cédula profesional 10506533'
@@ -100,7 +101,8 @@ No hay una receta para todas las rodillas, pero este es un orden razonable para 
 4. **PRP o células madre, si lo anterior no bastó** y tu desgaste es leve o moderado. Aquí conviene ir con los ojos
    abiertos: suele salir de tu bolsillo y la evidencia es más débil.
 5. **Un cirujano, si el cartílago ya se gastó por completo** y el dolor manda en tu vida. Ninguna infiltración
-   sustituye a una prótesis cuando de verdad hace falta.
+   sustituye a una prótesis cuando de verdad hace falta. Las señales están en
+   [alternativas a la prótesis de rodilla](/es/blog/alternativas-a-la-protesis-de-rodilla/).
 
 Si tu médico ya te habló de prótesis, no te infiltres por tu cuenta mientras decides. Los ortopedistas piden que
 pasen al menos tres meses entre una infiltración de cortisona y la cirugía, por el riesgo de infección.
